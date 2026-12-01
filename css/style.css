@@ -10,7 +10,7 @@ body {
     font-family: "Barlow", Arial, sans-serif;
     font-size: 18px;
     line-height: 1.6;
-    color: #302B36;
+    color: #293238;
     background-color: #FFFFFF;
 }
 
@@ -25,7 +25,7 @@ h1, h2, h3 {
 }
 
 h2 {
-    color: #49227B;
+    color: #7D263B;
     font-size: 30px;
     margin-bottom: 20px;
 }
@@ -36,7 +36,7 @@ h3 {
 }
 
 a {
-    color: #49227B;
+    color: #7D263B;
 }
 
 a:hover {
@@ -49,7 +49,7 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-    outline: 3px solid #9D3523;
+    outline: 3px solid #37434A;
     outline-offset: 4px;
 }
 
@@ -63,10 +63,10 @@ img {
     padding: 48px 0;
 }
 
-/* Cabeçalho roxo. Flex coloca a marca e o menu lado a lado. */
+/* Cabeçalho na cor vinho. Flex coloca a marca e o menu lado a lado. */
 #topo {
-    background-color: #49227B;
-    border-bottom: 5px solid #D6EF8A;
+    background-color: #7D263B;
+    border-bottom: 5px solid #E6B84A;
     color: #FFFFFF;
 }
 
@@ -110,15 +110,15 @@ img {
 }
 
 .menu a:hover {
-    color: #D6EF8A;
+    color: #E6B84A;
     text-decoration: underline;
 }
 
 /* A apresentação tem texto de um lado e a imagem do outro. */
 .hero {
-    background-color: #F0EDF5;
+    background-color: #F3F0F1;
     padding: 36px 0;
-    border-bottom: 1px solid #DCD5E5;
+    border-bottom: 1px solid #D9D3D5;
 }
 
 .hero-conteudo {
@@ -133,7 +133,7 @@ img {
 
 h1 {
     font-size: 40px;
-    color: #49227B;
+    color: #7D263B;
     margin-bottom: 18px;
 }
 
@@ -148,10 +148,10 @@ h1 {
 /* A mesma classe serve para o link de orçamento e para os botões do formulário. */
 .botao {
     display: inline-block;
-    background-color: #F47864;
-    color: #302B36;
+    background-color: #E6B84A;
+    color: #293238;
     padding: 10px 20px;
-    border: 1px solid #B85241;
+    border: 1px solid #9A741F;
     border-radius: 4px;
     font: inherit;
     font-weight: 600;
@@ -160,7 +160,7 @@ h1 {
 }
 
 .botao:hover {
-    background-color: #FFAD9E;
+    background-color: #F2CD76;
     text-decoration: none;
 }
 
@@ -196,16 +196,16 @@ h1 {
     padding: 24px;
     background-color: #FFFFFF;
     border: 1px solid #DCDCDC;
-    border-top: 5px solid #49227B;
+    border-top: 5px solid #7D263B;
     border-radius: 4px;
 }
 
 .card-upgrades {
-    border-top-color: #F47864;
+    border-top-color: #E6B84A;
 }
 
 .card-manutencao {
-    border-top-color: #A4C34F;
+    border-top-color: #37434A;
 }
 
 .card img {
@@ -242,12 +242,12 @@ h1 {
 .tabela th,
 .tabela td {
     padding: 12px 16px;
-    border: 1px solid #DCD5E5;
+    border: 1px solid #D9D3D5;
 }
 
 .tabela thead {
     color: #FFFFFF;
-    background-color: #49227B;
+    background-color: #7D263B;
 }
 
 .tabela tbody th {
@@ -255,7 +255,7 @@ h1 {
 }
 
 .tabela tfoot {
-    background-color: #D6EF8A;
+    background-color: #E6B84A;
     font-weight: 600;
 }
 
@@ -275,12 +275,12 @@ h1 {
 .aviso {
     font-size: 15px;
     margin-top: 10px;
-    color: #5A5261;
+    color: #5A5557;
 }
 
 fieldset {
     min-width: 0;
-    border: 1px solid #B3A3C5;
+    border: 1px solid #B9ACB0;
     border-radius: 4px;
     padding: 20px;
     margin-bottom: 22px;
@@ -289,7 +289,7 @@ fieldset {
 legend {
     padding: 0 8px;
     font-weight: 600;
-    color: #49227B;
+    color: #7D263B;
 }
 
 /* Block coloca a etiqueta em uma linha antes do campo. */
@@ -307,10 +307,10 @@ textarea {
     width: 100%;
     padding: 10px;
     margin-bottom: 16px;
-    border: 1px solid #B7B0BD;
+    border: 1px solid #B7B1B3;
     border-radius: 3px;
     background-color: #FFFFFF;
-    color: #302B36;
+    color: #293238;
     font: inherit;
     font-size: 16px;
 }
@@ -344,17 +344,17 @@ textarea {
 
 .botao-secundario {
     background-color: #FFFFFF;
-    border-color: #B7B0BD;
+    border-color: #B7B1B3;
 }
 
 .botao-secundario:hover {
-    background-color: #E9E5EF;
+    background-color: #E9E5E6;
 }
 
 /* Rodapé com os links de contato e o nome do aluno. */
 .rodape {
     padding: 26px 0;
-    background-color: #49227B;
+    background-color: #7D263B;
     color: #FFFFFF;
     font-size: 16px;
 }
@@ -373,7 +373,7 @@ textarea {
 }
 
 .rodape a {
-    color: #D6EF8A;
+    color: #E6B84A;
 }
 
 /* Em telas menores, muda as linhas de Flexbox para colunas. */

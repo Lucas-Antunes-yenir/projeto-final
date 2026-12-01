@@ -11,7 +11,7 @@ Preços ilustrativos:
 - Formatação: 1 dia útil, R$ 120.
 - Instalação de SSD: 2 dias úteis, R$ 90 + peça.
 - Montagem de computador: 3 dias úteis, R$ 250 + peças.
-Paleta: roxo #49227B, coral #F47864, verde-lima #D6EF8A.
-Cores de apoio: branco #FFFFFF, fundo #F7F5FA e texto #241535.
+Paleta: vinho #7D263B, amarelo-mostarda #E6B84A, cinza-grafite #37434A.
+Cores de apoio: branco #FFFFFF, fundo #F3F0F1 e texto #293238.
 Autor: Lucas.
 Formulário de demonstração com confirmação local.
