@@ -1,26 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <!-- UTF-8 permite acentos. Viewport ajusta a página à largura do celular. -->
+    <!-- Configuração da página -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pulso Informática: montagem de computadores, upgrades e manutenção. Conheça este projeto escolar e simule seu orçamento.">
     <title>Pulso Informática | Montagem e manutenção</title>
-    <!-- Este arquivo é o ícone que aparece na aba do navegador. -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
-    <!-- Os links abaixo carregam a fonte Barlow do Google Fonts. -->
+    <!-- Fonte Barlow e arquivo de estilos -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <!-- Liga esta página ao arquivo CSS que define cores, espaços e tamanhos. -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Cabeçalho. O id topo também é o destino do link Voltar ao topo. -->
+    <!-- Logo e menu. Os links com # levam às seções da página. -->
     <header id="topo" class="cabecalho">
         <div class="container cabecalho-conteudo">
-            <a class="marca" href="#topo"><img src="img/logo.svg" alt="Símbolo da Pulso Informática" width="44" height="44">pulso<span>informática</span></a>
-            <!-- Cada href com # leva até uma seção com o mesmo id. -->
+            <a class="marca" href="#topo">
+                <img src="img/logo.svg" alt="Símbolo da Pulso Informática" width="44" height="44">
+                pulso<span>informática</span>
+            </a>
             <nav aria-label="Menu principal">
                 <ul class="menu">
                     <li><a href="#sobre">A loja</a></li>
@@ -31,21 +31,19 @@
             </nav>
         </div>
     </header>
-    <!-- Main reúne o conteúdo principal da página. -->
     <main>
-        <!-- Apresentação inicial. Hero é o nome da classe desta área de destaque. -->
+        <!-- Apresentação da loja -->
         <section class="hero">
             <div class="container hero-conteudo">
                 <div class="hero-texto">
-                    <!-- H1 é o título principal. Span agrupa uma parte do texto dentro dele. -->
-                    <h1>Montagem e manutenção de <span>computadores</span></h1>
-                    <p>Montamos e cuidamos de computadores para <strong>estudar, trabalhar ou jogar</strong>. Confira os serviços e peça um <em>orçamento gratuito</em>.</p>
+                    <h1>Montagem e manutenção de computadores</h1>
+                    <p>Montamos e cuidamos de computadores para <strong>estudar, trabalhar ou jogar</strong>. Veja nossos serviços e peça um <em>orçamento gratuito</em>.</p>
                     <a href="#contato" class="botao">Pedir orçamento</a>
                 </div>
                 <img class="hero-imagem" src="img/hero.svg" alt="Computador de mesa roxo com monitor, teclado, mouse coral e gabinete com ventoinhas verdes" width="640" height="520">
             </div>
         </section>
-        <!-- Sobre a loja e lista ordenada com as quatro etapas do atendimento. -->
+        <!-- Sobre a loja e etapas do atendimento -->
         <section id="sobre" class="secao">
             <div class="container sobre-conteudo">
                 <div class="sobre-texto">
@@ -63,7 +61,7 @@
                 </div>
             </div>
         </section>
-        <!-- Três cartões. Cada article tem uma imagem, um título e uma lista de serviços. -->
+        <!-- Cada cartão tem uma imagem, um título e três serviços. -->
         <section id="servicos" class="secao secao-clara">
             <div class="container">
                 <h2>Nossos serviços</h2>
@@ -71,22 +69,34 @@
                     <article class="card card-computadores">
                         <img src="img/icone-computador.svg" alt="Monitor de computador" width="56" height="56">
                         <h3>Montagem de PC</h3>
-                        <ul><li>Montagem sob medida</li><li>Escolha de componentes</li><li>Configuração inicial</li></ul>
+                        <ul>
+                            <li>Montagem sob medida</li>
+                            <li>Escolha de componentes</li>
+                            <li>Configuração inicial</li>
+                        </ul>
                     </article>
                     <article class="card card-upgrades">
                         <img src="img/icone-upgrade.svg" alt="Módulo de memória para upgrade" width="56" height="56">
                         <h3>Upgrades</h3>
-                        <ul><li>Instalação de SSD</li><li>Expansão de memória</li><li>Troca de componentes</li></ul>
+                        <ul>
+                            <li>Instalação de SSD</li>
+                            <li>Expansão de memória</li>
+                            <li>Troca de componentes</li>
+                        </ul>
                     </article>
                     <article class="card card-manutencao">
                         <img src="img/icone-manutencao.svg" alt="Chave de manutenção" width="56" height="56">
                         <h3>Manutenção</h3>
-                        <ul><li>Limpeza interna</li><li>Formatação do sistema</li><li>Diagnóstico de problemas</li></ul>
+                        <ul>
+                            <li>Limpeza interna</li>
+                            <li>Formatação do sistema</li>
+                            <li>Diagnóstico de problemas</li>
+                        </ul>
                     </article>
                 </div>
             </div>
         </section>
-        <!-- Tabela. Thead é o cabeçalho, tbody guarda os serviços e tfoot é o rodapé. -->
+        <!-- Tabela com serviço, prazo e preço -->
         <section id="precos" class="secao">
             <div class="container">
                 <div class="titulo-precos">
@@ -96,59 +106,82 @@
                 <div class="tabela-container">
                     <table class="tabela">
                         <caption>Serviços e valores da Pulso Informática</caption>
-                        <thead><tr><th scope="col">Serviço</th><th scope="col">Prazo</th><th scope="col">Preço</th></tr></thead>
+                        <thead>
+                            <tr>
+                                <th scope="col">Serviço</th>
+                                <th scope="col">Prazo</th>
+                                <th scope="col">Preço</th>
+                            </tr>
+                        </thead>
                         <tbody>
-                            <tr><th scope="row">Diagnóstico</th><td>1 dia útil</td><td>Grátis</td></tr>
-                            <tr><th scope="row">Formatação</th><td>1 dia útil</td><td>R$ 120</td></tr>
-                            <tr><th scope="row">Instalação de SSD</th><td>2 dias úteis</td><td>R$ 90 + peça</td></tr>
-                            <tr><th scope="row">Montagem de computador</th><td>3 dias úteis</td><td>R$ 250 + peças</td></tr>
+                            <tr>
+                                <th scope="row">Diagnóstico</th>
+                                <td>1 dia útil</td>
+                                <td>Grátis</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Formatação</th>
+                                <td>1 dia útil</td>
+                                <td>R$ 120</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Instalação de SSD</th>
+                                <td>2 dias úteis</td>
+                                <td>R$ 90 + peça</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Montagem de computador</th>
+                                <td>3 dias úteis</td>
+                                <td>R$ 250 + peças</td>
+                            </tr>
                         </tbody>
-                        <!-- Colspan faz a célula do rodapé ocupar as três colunas. -->
-                        <tfoot><tr><td colspan="3">Orçamento gratuito. Consulte os valores das peças.</td></tr></tfoot>
+                        <!-- Colspan junta as três colunas do rodapé. -->
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">Orçamento gratuito. Consulte os valores das peças.</td>
+                            </tr>
+                        </tfoot>
                     </table>
                 </div>
             </div>
         </section>
-        <!-- Contato. Os dois fieldsets separam os dados pessoais e os dados do serviço. -->
         <section id="contato" class="secao contato">
             <div class="container contato-conteudo">
                 <div class="contato-texto">
                     <h2>Peça um orçamento</h2>
-                    <p>Conte o que você precisa e simule um pedido de orçamento.</p>
+                    <p>Preencha os campos abaixo com o serviço que você precisa.</p>
                     <p class="aviso">Formulário demonstrativo do projeto escolar. Use dados fictícios e uma senha de exemplo.</p>
                 </div>
-                <!-- Ao enviar, alert mostra uma confirmação. Return false evita o envio e o recarregamento. -->
-                <form class="formulario" onsubmit="alert('Simulação concluída! Seu orçamento de exemplo foi preenchido.'); return false;">
+                <!-- O envio mostra um aviso de teste. Return false mantém a página aberta. -->
+                <form class="formulario" onsubmit="alert('Teste concluído! Você preencheu o pedido de orçamento.'); return false;">
+                    <!-- O for de cada label corresponde ao id do campo. -->
                     <fieldset>
                         <legend>Seus dados</legend>
-                        <!-- O for do label combina com o id do input. Required torna o campo obrigatório. -->
                         <label for="nome">Nome</label>
                         <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
                         <label for="email">E-mail</label>
                         <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
-                        <!-- Password esconde os caracteres. Minlength exige o mínimo de seis caracteres. -->
-                        <label for="senha">Senha de exemplo para acompanhar o pedido</label>
+                        <label for="senha">Senha de teste</label>
                         <input type="password" id="senha" name="senha" minlength="6" placeholder="No mínimo 6 caracteres" required autocomplete="off">
                     </fieldset>
                     <fieldset>
                         <legend>Sobre o serviço</legend>
                         <label for="servico">O que você procura?</label>
-                        <!-- Select cria a lista de opções. O value identifica cada escolha. -->
                         <select id="servico" name="servico">
                             <option value="montagem">Montagem de computador</option>
                             <option value="upgrade">Upgrade de componentes</option>
                             <option value="manutencao">Manutenção</option>
                         </select>
                         <p class="rotulo">Qual é a urgência?</p>
-                        <!-- O mesmo name nos dois radios permite marcar somente uma urgência. -->
+                        <!-- O mesmo name permite escolher só uma urgência. -->
                         <div class="radios">
                             <label for="normal"><input type="radio" id="normal" name="urgencia" value="normal" checked> Normal</label>
                             <label for="urgente"><input type="radio" id="urgente" name="urgencia" value="urgente"> Urgente</label>
                         </div>
-                        <label for="mensagem">Conte um pouco mais</label>
+                        <label for="mensagem">Descreva o que você precisa</label>
                         <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como você usa o computador? O que gostaria de melhorar?" required></textarea>
                     </fieldset>
-                    <!-- Submit tenta enviar o formulário. Reset devolve os campos aos valores iniciais. -->
+                    <!-- Submit envia; reset limpa os campos. -->
                     <div class="acoes">
                         <button type="submit" class="botao">Simular orçamento</button>
                         <button type="reset" class="botao botao-secundario">Limpar</button>
@@ -157,14 +190,18 @@
             </div>
         </section>
     </main>
-    <!-- Rodapé. Mailto abre o aplicativo de e-mail e target blank abre o GitHub em outra aba. -->
+    <!-- Contato e autoria do projeto -->
     <footer class="rodape">
         <div class="container rodape-conteudo">
             <p><strong>Pulso Informática</strong><br>Projeto escolar · Loja fictícia · Feito por Lucas</p>
-            <div><a href="mailto:contato@pulso.example">contato@pulso.example</a><a href="https://github.com/Lucas-Antunes-yenir" target="_blank" rel="noopener noreferrer">Meu GitHub</a><a href="#topo">Voltar ao topo</a></div>
+            <div>
+                <a href="mailto:contato@pulso.example">contato@pulso.example</a>
+                <a href="https://github.com/Lucas-Antunes-yenir" target="_blank" rel="noopener noreferrer">Meu GitHub</a>
+                <a href="#topo">Voltar ao topo</a>
+            </div>
         </div>
     </footer>
-    <!-- Carrega o JavaScript depois do conteúdo da página. -->
+    <!-- JavaScript carregado depois do conteúdo -->
     <script src="js/script.js"></script>
 </body>
 </html>
