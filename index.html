@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <!-- UTF-8 permite acentos. Viewport ajusta a página à largura do celular. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Pulso Informática: montagem de computadores, upgrades e manutenção. Conheça este projeto escolar e simule seu orçamento.">
     <title>Pulso Informática | Um novo ritmo para seu computador</title>
+    <!-- Este arquivo é o ícone que aparece na aba do navegador. -->
     <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <!-- Os links abaixo carregam a fonte Barlow do Google Fonts. -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Liga esta página ao arquivo CSS que define cores, espaços e tamanhos. -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <!-- Cabeçalho. O id topo também é o destino do link Voltar ao topo. -->
     <header id="topo" class="cabecalho">
         <div class="container cabecalho-conteudo">
             <a class="marca" href="#topo"><img src="img/logo.svg" alt="Símbolo da Pulso Informática" width="44" height="44">pulso<span>informática</span></a>
+            <!-- Cada href com # leva até uma seção com o mesmo id. -->
             <nav aria-label="Menu principal">
                 <ul class="menu">
                     <li><a href="#sobre">A loja</a></li>
@@ -25,11 +31,14 @@
             </nav>
         </div>
     </header>
+    <!-- Main reúne o conteúdo principal da página. -->
     <main>
+        <!-- Apresentação inicial. Hero é o nome da classe desta área de destaque. -->
         <section class="hero">
             <div class="container hero-conteudo">
                 <div class="hero-texto">
                     <p class="categoria">Computadores · Upgrades · Manutenção</p>
+                    <!-- H1 é o título principal. Span permite colorir só uma parte dele. -->
                     <h1>Um novo ritmo para o seu <span>computador.</span></h1>
                     <p>Do primeiro trabalho ao próximo jogo. Aqui, <strong>seu computador ganha novas possibilidades</strong> com soluções <em>do seu jeito</em>.</p>
                     <a href="#contato" class="botao">Vamos montar sua solução</a>
@@ -38,6 +47,7 @@
                 <img class="hero-imagem" src="img/hero.svg" alt="Computador de mesa roxo com monitor, teclado, mouse coral e gabinete com ventoinhas verdes" width="640" height="520">
             </div>
         </section>
+        <!-- Sobre a loja e lista ordenada com as quatro etapas do atendimento. -->
         <section id="sobre" class="secao">
             <div class="container sobre-conteudo">
                 <div class="sobre-texto">
@@ -56,6 +66,7 @@
                 </div>
             </div>
         </section>
+        <!-- Três cartões. Cada article tem uma imagem, um título e uma lista de serviços. -->
         <section id="servicos" class="secao secao-clara">
             <div class="container">
                 <p class="categoria">Nossas soluções</p>
@@ -79,6 +90,7 @@
                 </div>
             </div>
         </section>
+        <!-- Tabela. Thead é o cabeçalho, tbody guarda os serviços e tfoot é o rodapé. -->
         <section id="precos" class="secao">
             <div class="container">
                 <div class="titulo-precos">
@@ -95,11 +107,13 @@
                             <tr><th scope="row">Instalação de SSD</th><td>2 dias úteis</td><td>R$ 90 + peça</td></tr>
                             <tr><th scope="row">Montagem de computador</th><td>3 dias úteis</td><td>R$ 250 + peças</td></tr>
                         </tbody>
+                        <!-- Colspan faz a célula do rodapé ocupar as três colunas. -->
                         <tfoot><tr><td colspan="3">Seu próximo passo começa com um orçamento grátis.</td></tr></tfoot>
                     </table>
                 </div>
             </div>
         </section>
+        <!-- Contato. Os dois fieldsets separam os dados pessoais e os dados do serviço. -->
         <section id="contato" class="secao contato">
             <div class="container contato-conteudo">
                 <div class="contato-texto">
@@ -108,25 +122,30 @@
                     <p>Conte o que você precisa e simule um pedido de orçamento.</p>
                     <p class="aviso">Formulário demonstrativo do projeto escolar. Use dados fictícios e uma senha de exemplo.</p>
                 </div>
+                <!-- Ao enviar, alert mostra uma confirmação. Return false evita o envio e o recarregamento. -->
                 <form class="formulario" onsubmit="alert('Simulação concluída! Seu orçamento de exemplo foi preenchido.'); return false;">
                     <fieldset>
                         <legend>Seus dados</legend>
+                        <!-- O for do label combina com o id do input. Required torna o campo obrigatório. -->
                         <label for="nome">Nome</label>
                         <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
                         <label for="email">E-mail</label>
                         <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+                        <!-- Password esconde os caracteres. Minlength exige o mínimo de seis caracteres. -->
                         <label for="senha">Senha de exemplo para acompanhar o pedido</label>
                         <input type="password" id="senha" name="senha" minlength="6" placeholder="No mínimo 6 caracteres" required autocomplete="off">
                     </fieldset>
                     <fieldset>
                         <legend>Sua próxima solução</legend>
                         <label for="servico">O que você procura?</label>
+                        <!-- Select cria a lista de opções. O value identifica cada escolha. -->
                         <select id="servico" name="servico">
                             <option value="montagem">Montagem de computador</option>
                             <option value="upgrade">Upgrade de componentes</option>
                             <option value="manutencao">Manutenção</option>
                         </select>
                         <p class="rotulo">Qual é a urgência?</p>
+                        <!-- O mesmo name nos dois radios permite marcar somente uma urgência. -->
                         <div class="radios">
                             <label for="normal"><input type="radio" id="normal" name="urgencia" value="normal" checked> Normal</label>
                             <label for="urgente"><input type="radio" id="urgente" name="urgencia" value="urgente"> Urgente</label>
@@ -134,6 +153,7 @@
                         <label for="mensagem">Conte um pouco mais</label>
                         <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como você usa o computador? O que gostaria de melhorar?" required></textarea>
                     </fieldset>
+                    <!-- Submit tenta enviar o formulário. Reset devolve os campos aos valores iniciais. -->
                     <div class="acoes">
                         <button type="submit" class="botao">Simular orçamento</button>
                         <button type="reset" class="botao botao-secundario">Limpar</button>
@@ -142,12 +162,14 @@
             </div>
         </section>
     </main>
+    <!-- Rodapé. Mailto abre o aplicativo de e-mail e target blank abre o GitHub em outra aba. -->
     <footer class="rodape">
         <div class="container rodape-conteudo">
             <p><strong>Pulso Informática</strong><br>Projeto escolar · Loja fictícia · Feito por Lucas</p>
             <div><a href="mailto:contato@pulso.example">contato@pulso.example</a><a href="https://github.com/Lucas-Antunes-yenir" target="_blank" rel="noopener noreferrer">Meu GitHub</a><a href="#topo">Voltar ao topo</a></div>
         </div>
     </footer>
+    <!-- Carrega o JavaScript depois do conteúdo da página. -->
     <script src="js/script.js"></script>
 </body>
 </html>

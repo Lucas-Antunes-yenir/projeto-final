@@ -1,14 +1,19 @@
 /* Reset e estilos gerais */
+/* O asterisco seleciona tudo. O reset tira os espaços padrão do navegador.
+   Border-box inclui borda e padding na largura e altura de cada caixa. */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Smooth faz os links internos rolarem suavemente até a seção escolhida. */
 html {
     scroll-behavior: smooth;
 }
 
+/* Estilo base da página. Arial é a fonte de reserva se Barlow não carregar.
+   Line-height define o espaço entre as linhas do texto. */
 body {
     font-family: "Barlow", Arial, sans-serif;
     color: #241535;
@@ -17,6 +22,8 @@ body {
     line-height: 1.6;
 }
 
+/* Mantém o conteúdo centralizado. Width 90% deixa uma margem nas laterais;
+   max-width limita o crescimento em telas grandes. */
 .container {
     max-width: 1100px;
     width: 90%;
@@ -28,6 +35,8 @@ a {
     text-underline-offset: 5px;
 }
 
+/* Focus-visible destaca o controle selecionado ao navegar com a tecla Tab.
+   Outline desenha o contorno, e outline-offset afasta esse contorno da borda. */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -72,6 +81,8 @@ h3 {
     background: white;
 }
 
+/* Display flex organiza logo e menu lado a lado. Space-between os afasta;
+   align-items center alinha os dois na vertical, e gap cria o espaço entre eles. */
 .cabecalho-conteudo {
     display: flex;
     align-items: center;
@@ -116,6 +127,7 @@ h3 {
     color: #713FAC;
 }
 
+/* Last-child escolhe o último item da lista. Aqui, destaca o link Pedir orçamento. */
 .menu li:last-child a {
     display: inline-block;
     padding: 10px 16px;
@@ -124,6 +136,7 @@ h3 {
 }
 
 /* Apresentação */
+/* Linear-gradient cria a passagem de uma cor para outra no fundo. */
 .hero {
     background: linear-gradient(120deg, #32184F, #623592);
     color: white;
@@ -136,6 +149,7 @@ h3 {
     gap: 20px;
 }
 
+/* Flex 1 faz o texto aproveitar o espaço disponível dentro do contêiner flexível. */
 .hero-texto {
     flex: 1;
 }
@@ -157,6 +171,8 @@ h1 span {
     color: #D6EF8A;
 }
 
+/* O sinal > escolhe os parágrafos diretamente dentro de hero-texto.
+   Not deixa de fora o parágrafo com a classe categoria. */
 .hero-texto > p:not(.categoria) {
     max-width: 480px;
     color: #EFE7F8;
@@ -164,6 +180,7 @@ h1 span {
     margin-bottom: 30px;
 }
 
+/* Largura em porcentagem acompanha o contêiner. Height auto mantém a proporção da imagem. */
 .hero-imagem {
     width: 50%;
     height: auto;
@@ -182,10 +199,12 @@ h1 span {
     cursor: pointer;
 }
 
+/* Hover aplica esta cor quando o ponteiro fica sobre o botão ou link. */
 .botao:hover {
     background: #FF9986;
 }
 
+/* Fit-content faz a largura acompanhar o conteúdo do link. */
 .link-hero {
     display: block;
     width: fit-content;
@@ -225,6 +244,7 @@ h1 span {
     margin-bottom: 12px;
 }
 
+/* Marker seleciona os números ou bolinhas da lista para mudar a aparência deles. */
 .passos li::marker {
     color: #49227B;
     font-weight: 700;
@@ -234,6 +254,7 @@ h1 span {
     background: #F7F5FA;
 }
 
+/* Os três cartões ficam na mesma linha com um espaço de 24px entre eles. */
 .cards {
     display: flex;
     gap: 24px;
@@ -296,10 +317,12 @@ h1 span {
     color: #655771;
 }
 
+/* Se a tabela ficar mais larga que a área disponível, permite rolar essa área na horizontal. */
 .tabela-container {
     overflow-x: auto;
 }
 
+/* Border-collapse une as bordas das células da tabela. */
 .tabela {
     width: 100%;
     border-collapse: collapse;
@@ -330,6 +353,7 @@ h1 span {
     border-bottom: 1px solid #DED6E6;
 }
 
+/* Nth-child(even) seleciona as linhas pares do corpo da tabela e alterna a cor do fundo. */
 .tabela tbody tr:nth-child(even) {
     background: #F7F5FA;
 }
@@ -390,6 +414,7 @@ legend {
     border-radius: 5px;
 }
 
+/* Display block faz cada etiqueta ocupar uma linha antes do campo correspondente. */
 label,
 .rotulo {
     display: block;
@@ -398,8 +423,10 @@ label,
     margin-bottom: 7px;
 }
 
+/* Estas regras são compartilhadas pelos campos de texto, listas e caixas de mensagem. */
 input,
 select,
+/* Resize vertical permite aumentar a caixa de mensagem somente na altura. */
 textarea {
     width: 100%;
     padding: 12px;
@@ -430,6 +457,8 @@ textarea {
     font-weight: 400;
 }
 
+/* Width auto evita que as bolinhas ocupem toda a largura, como os campos de texto.
+   Accent-color define a cor da opção marcada. */
 .radios input {
     width: auto;
     margin: 0;
@@ -477,6 +506,8 @@ textarea {
 }
 
 /* Celular */
+/* Em telas de até 768px, estas regras reorganizam o site para caber no celular.
+   Flex-direction column coloca os elementos uns abaixo dos outros. */
 @media (max-width: 768px) {
     .cabecalho-conteudo,
     .hero-conteudo,
@@ -547,6 +578,7 @@ textarea {
         font-size: 15px;
     }
 
+    /* Seleciona a segunda coluna da tabela, onde estão os prazos. */
     .tabela td:nth-child(2) {
         min-width: 80px;
     }
@@ -556,6 +588,7 @@ textarea {
     }
 }
 
+/* Respeita a preferência do aparelho por menos animação, usando rolagem direta. */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
