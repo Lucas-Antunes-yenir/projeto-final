@@ -1,58 +1,563 @@
-/* =========================================================
-   CSS EXTERNO da landing page (tópico 15)
-   Preencha cada bloco na ordem do roteiro.
-   Paleta sugerida:
-     azul-marinho  #1B2A4A
-     verde-azulado #0F8B8D
-     âmbar         #F2A541
-     cinza claro   #F4F7FA
-   ========================================================= */
+/* Reset e estilos gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-/* ETAPA 5 · Tópico 16: reset inicial
-   seletor universal * → margin 0, padding 0, box-sizing border-box */
+html {
+    scroll-behavior: smooth;
+}
 
+body {
+    font-family: "Barlow", Arial, sans-serif;
+    color: #241535;
+    background: #ffffff;
+    font-size: 18px;
+    line-height: 1.6;
+}
 
-/* ETAPA 5 · Tópicos 17 e 20: body
-   font-family, font-size 18px, line-height, color, background-color */
+.container {
+    max-width: 1100px;
+    width: 90%;
+    margin: 0 auto;
+}
 
+a {
+    color: inherit;
+    text-underline-offset: 5px;
+}
 
-/* ETAPA 5 · Tópico 19: seletores de tag (h2, h3, p, a) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #A8442F;
+    outline-offset: 5px;
+}
 
+h1, h2, h3 {
+    line-height: 1.12;
+}
 
-/* ETAPA 5 · .container
-   max-width 1100px, margin 0 auto, padding 0 24px */
+h2 {
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 24px;
+}
 
+h3 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
 
-/* ETAPA 6 · Tópico 18: cabeçalho com Flexbox
-   .cabecalho, .cabecalho-conteudo (display flex, space-between),
-   .marca, .menu ul (flex, gap, list-style none), .menu a, .menu a:hover */
+.categoria {
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
 
+.secao {
+    padding: 88px 0;
+    scroll-margin-top: 24px;
+}
 
-/* ETAPA 6 · Tópico 17: hero
-   .hero (background linear-gradient), .hero-conteudo (flex),
-   .hero-texto (flex: 1), .hero h1, .destaque, .hero-imagem */
+/* Cabeçalho */
+.cabecalho {
+    border-bottom: 1px solid #E8E0EE;
+    background: white;
+}
 
+.cabecalho-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px 0;
+}
 
-/* ETAPA 6 · .botao e .botao:hover */
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-decoration: none;
+    line-height: 1;
+}
 
+.marca span {
+    border-left: 1px solid #C9BBD5;
+    padding-left: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+}
 
-/* ETAPA 7 · seções: .secao (padding), .secao-clara (background) */
+.menu {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    align-items: center;
+    font-weight: 600;
+    font-size: 16px;
+}
 
+.menu a {
+    text-decoration: none;
+}
 
-/* ETAPA 7 · Tópico 18: .cards (flex + gap) e .card (flex: 1, borda, sombra) */
+.menu a:hover {
+    color: #713FAC;
+}
 
+.menu li:last-child a {
+    display: inline-block;
+    padding: 10px 16px;
+    border: 1px solid #49227B;
+    border-radius: 6px;
+}
 
-/* ETAPA 7 · Tópico 12: .tabela (border-collapse), th, td, thead, tfoot */
+/* Apresentação */
+.hero {
+    background: linear-gradient(120deg, #32184F, #623592);
+    color: white;
+    padding: 64px 0 72px;
+}
 
+.hero-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
 
-/* ETAPA 7 · Tópico 14: fieldset, legend, label, input, select, textarea */
+.hero-texto {
+    flex: 1;
+}
 
+.hero .categoria {
+    color: #D6EF8A;
+    font-size: 13px;
+}
 
-/* ETAPA 7 · .rodape */
+h1 {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: -2.5px;
+    line-height: 1.02;
+    margin-bottom: 28px;
+}
 
+h1 span {
+    color: #D6EF8A;
+}
 
-/* ETAPA 7 · Tópico 21: responsividade
-   @media (max-width: 768px) {
-       colocar flex-direction: column em
-       .cabecalho-conteudo, .hero-conteudo e .cards
-   } */
+.hero-texto > p:not(.categoria) {
+    max-width: 480px;
+    color: #EFE7F8;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-imagem {
+    width: 50%;
+    height: auto;
+}
+
+.botao {
+    display: inline-block;
+    padding: 15px 24px;
+    border: 2px solid transparent;
+    border-radius: 7px;
+    background: #F47864;
+    color: #241535;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background: #FF9986;
+}
+
+.link-hero {
+    display: block;
+    width: fit-content;
+    margin-top: 18px;
+    font-size: 16px;
+    color: #EEE4F8;
+}
+
+/* Sobre e serviços */
+.sobre-conteudo {
+    display: flex;
+    gap: 70px;
+}
+
+.sobre-texto {
+    flex: 1;
+}
+
+.sobre-texto .categoria,
+#precos .categoria,
+#servicos .categoria {
+    color: #68418D;
+}
+
+.passos {
+    flex: 1;
+    border-left: 4px solid #F47864;
+    padding: 10px 0 10px 32px;
+}
+
+.passos ol {
+    padding-left: 24px;
+}
+
+.passos li {
+    padding-left: 6px;
+    margin-bottom: 12px;
+}
+
+.passos li::marker {
+    color: #49227B;
+    font-weight: 700;
+}
+
+.secao-clara {
+    background: #F7F5FA;
+}
+
+.cards {
+    display: flex;
+    gap: 24px;
+    margin-top: 36px;
+}
+
+.card {
+    flex: 1;
+    padding: 30px;
+    border-radius: 12px;
+    color: #32184F;
+}
+
+.card-computadores {
+    background: #E8DEF6;
+}
+
+.card-upgrades {
+    background: #D6EF8A;
+}
+
+.card-manutencao {
+    background: #FFBAAA;
+}
+
+.card img {
+    margin-bottom: 30px;
+}
+
+.card h3 {
+    max-width: 230px;
+    font-size: 28px;
+}
+
+.card ul {
+    padding-left: 20px;
+    font-size: 17px;
+}
+
+.card li {
+    margin-top: 7px;
+}
+
+/* Tabela */
+.titulo-precos {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 28px;
+}
+
+.titulo-precos h2 {
+    margin: 0;
+    max-width: 550px;
+}
+
+.titulo-precos > p {
+    font-size: 16px;
+    color: #655771;
+}
+
+.tabela-container {
+    overflow-x: auto;
+}
+
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabela caption {
+    text-align: left;
+    font-size: 16px;
+    padding-bottom: 12px;
+}
+
+.tabela th,
+.tabela td {
+    padding: 20px 24px;
+}
+
+.tabela thead {
+    background: #49227B;
+    color: white;
+}
+
+.tabela tbody th {
+    font-weight: 600;
+}
+
+.tabela tbody tr {
+    border-bottom: 1px solid #DED6E6;
+}
+
+.tabela tbody tr:nth-child(even) {
+    background: #F7F5FA;
+}
+
+.tabela tfoot {
+    background: #D6EF8A;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Formulário */
+.contato {
+    background: #F0EAF7;
+}
+
+.contato-conteudo {
+    display: flex;
+    align-items: start;
+    gap: 70px;
+}
+
+.contato-texto {
+    flex: 0.85;
+}
+
+.contato-texto h2 {
+    font-size: 48px;
+    max-width: 380px;
+}
+
+.aviso {
+    font-size: 15px;
+    margin-top: 26px;
+    padding-top: 24px;
+    border-top: 1px solid #CDBDDB;
+}
+
+.formulario {
+    flex: 1.15;
+    min-width: 0;
+}
+
+fieldset {
+    border: 1px solid #C5B3D6;
+    border-radius: 10px;
+    background: white;
+    padding: 22px;
+    margin-bottom: 24px;
+    min-width: 0;
+}
+
+legend {
+    background: #49227B;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+label,
+.rotulo {
+    display: block;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #BDB0CA;
+    border-radius: 5px;
+    color: #241535;
+    font: inherit;
+    font-size: 16px;
+    background: #FFF;
+    margin-bottom: 17px;
+}
+
+textarea {
+    resize: vertical;
+    margin-bottom: 0;
+}
+
+.radios {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 16px;
+}
+
+.radios label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-weight: 400;
+}
+
+.radios input {
+    width: auto;
+    margin: 0;
+    accent-color: #49227B;
+}
+
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.botao-secundario {
+    background: transparent;
+    border-color: #49227B;
+}
+
+.botao-secundario:hover {
+    background: #DFD2ED;
+}
+
+/* Rodapé */
+.rodape {
+    background: #28153E;
+    color: #F3EBFC;
+    padding: 40px 0;
+    font-size: 16px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.rodape-conteudo div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.rodape a:hover {
+    color: #D6EF8A;
+}
+
+/* Celular */
+@media (max-width: 768px) {
+    .cabecalho-conteudo,
+    .hero-conteudo,
+    .cards,
+    .sobre-conteudo,
+    .titulo-precos,
+    .contato-conteudo,
+    .rodape-conteudo {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .cabecalho-conteudo {
+        align-items: center;
+        gap: 22px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .menu li:last-child a {
+        padding: 6px 10px;
+    }
+
+    .hero {
+        padding: 48px 0 28px;
+    }
+
+    h1 {
+        font-size: 48px;
+        max-width: 550px;
+    }
+
+    .hero-imagem {
+        width: 100%;
+        max-width: 510px;
+        align-self: center;
+    }
+
+    .secao {
+        padding: 56px 0;
+    }
+
+    h2,
+    .contato-texto h2 {
+        font-size: 34px;
+    }
+
+    .sobre-conteudo,
+    .contato-conteudo {
+        gap: 36px;
+    }
+
+    .card h3 {
+        max-width: none;
+    }
+
+    .card img {
+        margin-bottom: 20px;
+    }
+
+    .tabela th,
+    .tabela td {
+        padding: 14px 10px;
+        font-size: 15px;
+    }
+
+    .tabela td:nth-child(2) {
+        min-width: 80px;
+    }
+
+    fieldset {
+        padding: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
