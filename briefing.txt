@@ -1,0 +1,17 @@
+Nome do negócio: Pulso Informática (loja fictícia).
+Frase principal: Um novo ritmo para o seu computador.
+Público: estudantes, profissionais e pessoas que usam o computador para jogar.
+Objetivo: apresentar soluções de informática e receber pedidos de orçamento.
+Serviços:
+- Computadores: montagem sob medida, escolha de componentes, configuração inicial.
+- Upgrades: instalação de SSD, expansão de memória, troca de componentes.
+- Manutenção: limpeza interna, formatação, diagnóstico.
+Preços ilustrativos:
+- Diagnóstico: 1 dia útil, grátis.
+- Formatação: 1 dia útil, R$ 120.
+- Instalação de SSD: 2 dias úteis, R$ 90 + peça.
+- Montagem de computador: 3 dias úteis, R$ 250 + peças.
+Paleta: roxo #49227B, coral #F47864, verde-lima #D6EF8A.
+Cores de apoio: branco #FFFFFF, fundo #F7F5FA e texto #241535.
+Autor: Lucas.
+Formulário de demonstração com confirmação local.

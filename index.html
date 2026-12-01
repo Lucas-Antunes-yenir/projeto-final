@@ -1,93 +1,153 @@
-<!-- =====================================================
-     PROJETO: LANDING PAGE · Programação Web (tópicos 1 a 25)
-     Siga o roteiro da aula. Cada "FAÇA AQUI" é uma etapa.
-     ===================================================== -->
-
-<!-- ETAPA 1 · Tópico 6: escreva o Doctype na linha abaixo -->
-
-
+<!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <!-- ETAPA 1 · Tópico 6: FAÇA AQUI
-         1) meta charset UTF-8
-         2) meta viewport (para o celular - tópico 21)
-         3) meta description com uma frase sobre o seu negócio
-         4) title: "NomeDoNegócio | o que ele faz"            -->
-
-
-    <!-- ETAPA 6 · Tópico 20: link do Google Fonts (cole aqui) -->
-
-
-    <!-- ETAPA 5 · Tópico 15: ligue o CSS externo css/style.css -->
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pulso Informática: montagem de computadores, upgrades e manutenção. Conheça este projeto escolar e simule seu orçamento.">
+    <title>Pulso Informática | Um novo ritmo para seu computador</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-       <h1>Projeto final</h1>
-
-    <!-- ETAPA 2 · CABEÇALHO (tópicos 10 e 11)
-         <header id="topo" class="cabecalho">
-           - um link para #topo com o logo (img/logo.svg + alt) e o nome
-           - um <nav class="menu"> com uma <ul> de 4 links âncora:
-             #sobre  #servicos  #precos  #contato
-    -->
-
-
+    <header id="topo" class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <a class="marca" href="#topo"><img src="img/logo.svg" alt="Símbolo da Pulso Informática" width="44" height="44">pulso<span>informática</span></a>
+            <nav aria-label="Menu principal">
+                <ul class="menu">
+                    <li><a href="#sobre">A loja</a></li>
+                    <li><a href="#servicos">Soluções</a></li>
+                    <li><a href="#precos">Preços</a></li>
+                    <li><a href="#contato">Pedir orçamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
     <main>
-
-        <!-- ETAPA 2 · HERO (tópicos 8, 9 e 11)
-             <section class="hero">
-               - UM único <h1> com a frase principal do negócio
-               - um <p> usando <strong> e <em>
-               - um link com class="botao" apontando para #contato
-               - a imagem img/hero.svg com alt
-        -->
-
-
-        <!-- ETAPA 2 · SOBRE (tópico 9)
-             <section id="sobre" class="secao">
-               - <h2>, um <p> e um <h3>
-               - uma lista ORDENADA (<ol>) com 4 passos do atendimento
-        -->
-
-
-        <!-- ETAPA 3 · SERVIÇOS (tópicos 9 e 11)
-             <section id="servicos" class="secao secao-clara">
-               - <h2>
-               - uma <div class="cards"> com 3 <article class="card">
-                 cada card: ícone (img), <h3> e uma <ul> com 3 itens
-        -->
-
-
-        <!-- ETAPA 3 · PREÇOS (tópico 12)
-             <section id="precos" class="secao">
-               - <h2> e uma <table class="tabela">
-               - <thead> com 3 colunas: Serviço | Prazo | Preço
-               - <tbody> com pelo menos 4 linhas
-               - <tfoot> com UMA célula usando colspan="3"
-        -->
-
-
-        <!-- ETAPA 4 · CONTATO (tópico 14)
-             <section id="contato" class="secao secao-clara">
-               - <form class="formulario"> com DOIS <fieldset> + <legend>
-               - fieldset 1: nome (text), e-mail (email), senha (password)
-               - fieldset 2: <select> com 3 opções, 2 radios, <textarea>
-               - todo campo com <label for="..."> ligado ao id
-               - botões submit e reset
-        -->
-
+        <section class="hero">
+            <div class="container hero-conteudo">
+                <div class="hero-texto">
+                    <p class="categoria">Computadores · Upgrades · Manutenção</p>
+                    <h1>Um novo ritmo para o seu <span>computador.</span></h1>
+                    <p>Do primeiro trabalho ao próximo jogo. Aqui, <strong>seu computador ganha novas possibilidades</strong> com soluções <em>do seu jeito</em>.</p>
+                    <a href="#contato" class="botao">Vamos montar sua solução</a>
+                    <a class="link-hero" href="#servicos">Conheça nossas soluções</a>
+                </div>
+                <img class="hero-imagem" src="img/hero.svg" alt="Computador de mesa roxo com monitor, teclado, mouse coral e gabinete com ventoinhas verdes" width="640" height="520">
+            </div>
+        </section>
+        <section id="sobre" class="secao">
+            <div class="container sobre-conteudo">
+                <div class="sobre-texto">
+                    <p class="categoria">A loja</p>
+                    <h2>Tecnologia que acompanha você.</h2>
+                    <p>A Pulso é uma loja fictícia de informática criada por Lucas para o projeto final de Programação Web. Nossa proposta é ajudar estudantes, profissionais e jogadores a escolher, cuidar e aproveitar melhor cada computador.</p>
+                </div>
+                <div class="passos">
+                    <h3>Da ideia ao computador pronto</h3>
+                    <ol>
+                        <li>Conte como você usa seu computador.</li>
+                        <li>Receba uma sugestão de peças ou serviços.</li>
+                        <li>Confira os valores e aprove o orçamento.</li>
+                        <li>Retire seu equipamento configurado e testado.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        <section id="servicos" class="secao secao-clara">
+            <div class="container">
+                <p class="categoria">Nossas soluções</p>
+                <h2>O próximo passo do seu setup.</h2>
+                <div class="cards">
+                    <article class="card card-computadores">
+                        <img src="img/icone-computador.svg" alt="Monitor de computador" width="56" height="56">
+                        <h3>Um PC para chamar de seu</h3>
+                        <ul><li>Montagem sob medida</li><li>Escolha de componentes</li><li>Configuração inicial</li></ul>
+                    </article>
+                    <article class="card card-upgrades">
+                        <img src="img/icone-upgrade.svg" alt="Módulo de memória para upgrade" width="56" height="56">
+                        <h3>Mais fôlego, mesmo PC</h3>
+                        <ul><li>Instalação de SSD</li><li>Expansão de memória</li><li>Troca de componentes</li></ul>
+                    </article>
+                    <article class="card card-manutencao">
+                        <img src="img/icone-manutencao.svg" alt="Chave de manutenção" width="56" height="56">
+                        <h3>Cuidado em cada detalhe</h3>
+                        <ul><li>Limpeza interna</li><li>Formatação do sistema</li><li>Diagnóstico de problemas</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="precos" class="secao">
+            <div class="container">
+                <div class="titulo-precos">
+                    <div><p class="categoria">Preços sem mistério</p><h2>Planeje seu próximo upgrade.</h2></div>
+                    <p>Valores ilustrativos do projeto.<br>Peças cobradas à parte.</p>
+                </div>
+                <div class="tabela-container">
+                    <table class="tabela">
+                        <caption>Serviços e valores da Pulso Informática</caption>
+                        <thead><tr><th scope="col">Serviço</th><th scope="col">Prazo</th><th scope="col">Preço</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Diagnóstico</th><td>1 dia útil</td>Grátis</td></tr>
+                            <tr><th scope="row">Formatação</th><td>1 dia útil</td>R$ 120</td></tr>
+                            <tr><th scope="row">Instalação de SSD</th><td>2 dias úteis</td>R$ 90 + peça</td></tr>
+                            <tr><th scope="row">Montagem de computador</th><td>3 dias úteis</td>R$ 250 + peças</td></tr>
+                        </tbody>
+                        <tfoot><tr><td colspan="3">Seu próximo passo começa com um orçamento grátis.</td></tr></tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+        <section id="contato" class="secao contato">
+            <div class="container contato-conteudo">
+                <div class="contato-texto">
+                    <p class="categoria">Vamos conversar</p>
+                    <h2>Seu setup tem um próximo capítulo.</h2>
+                    <p>Conte o que você precisa e simule um pedido de orçamento.</p>
+                    <p class="aviso">Formulário demonstrativo do projeto escolar. Use dados fictícios e uma senha de exemplo.</p>
+                </div>
+                <form class="formulario" onsubmit="alert('Simulação concluída! Seu orçamento de exemplo foi preenchido.'); return false;">
+                    <fieldset>
+                        <legend>Seus dados</legend>
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+                        <label for="senha">Senha de exemplo para acompanhar o pedido</label>
+                        <input type="password" id="senha" name="senha" minlength="6" placeholder="No mínimo 6 caracteres" required autocomplete="off">
+                    </fieldset>
+                    <fieldset>
+                        <legend>Sua próxima solução</legend>
+                        <label for="servico">O que você procura?</label>
+                        <select id="servico" name="servico">
+                            <option value="montagem">Montagem de computador</option>
+                            <option value="upgrade">Upgrade de componentes</option>
+                            <option value="manutencao">Manutenção</option>
+                        </select>
+                        <p class="rotulo">Qual é a urgência?</p>
+                        <div class="radios">
+                            <label for="normal"><input type="radio" id="normal" name="urgencia" value="normal" checked> Normal</label>
+                            <label for="urgente"><input type="radio" id="urgente" name="urgencia" value="urgente"> Urgente</label>
+                        </div>
+                        <label for="mensagem">Conte um pouco mais</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como você usa o computador? O que gostaria de melhorar?" required></textarea>
+                    </fieldset>
+                    <div class="acoes">
+                        <button type="submit" class="botao">Simular orçamento</button>
+                        <button type="reset" class="botao botao-secundario">Limpar</button>
+                    </div>
+                </form>
+            </div>
+        </section>
     </main>
-
-    <!-- ETAPA 4 · RODAPÉ (tópico 10)
-         <footer class="rodape">: ano, SEU NOME, link mailto:,
-         link para o seu GitHub (target="_blank") e link #topo
-    -->
-
-
-    <!-- ETAPA 8 · Tópico 22: ligue o js/script.js aqui (final do body) -->
-
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <p><strong>Pulso Informática</strong><br>Projeto escolar · Loja fictícia · Feito por Lucas</p>
+            <div><a href="mailto:contato@pulso.example">contato@pulso.example</a><a href="https://github.com/Lucas-Antunes-yenir" target="_blank" rel="noopener noreferrer">Meu GitHub</a><a href="#topo">Voltar ao topo</a></div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
 </body>
-
 </html>
