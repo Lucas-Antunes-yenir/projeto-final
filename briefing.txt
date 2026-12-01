@@ -1,5 +1,5 @@
 Nome do negócio: Pulso Informática (loja fictícia).
-Frase principal: Um novo ritmo para o seu computador.
+Frase principal: Montagem e manutenção de computadores.
 Público: estudantes, profissionais e pessoas que usam o computador para jogar.
 Objetivo: apresentar soluções de informática e receber pedidos de orçamento.
 Serviços:
