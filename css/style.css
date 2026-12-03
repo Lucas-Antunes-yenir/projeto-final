@@ -1,455 +1,504 @@
-/* Tira as margens padrão e inclui borda e padding no tamanho das caixas. */
+/* Reset: começa sem as margens padrão do navegador. */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Fonte, tamanho e cores usados na maior parte da página. */
 body {
+    background-color: #FAF9F6;
+    color: #20272C;
     font-family: "Barlow", Arial, sans-serif;
     font-size: 18px;
     line-height: 1.6;
-    color: #293238;
-    background-color: #FFFFFF;
 }
 
+/* A largura acompanha a tela, até o limite de 1100px. */
 .container {
     width: 90%;
     max-width: 1100px;
     margin: 0 auto;
 }
 
-h1, h2, h3 {
-    line-height: 1.25;
-}
-
-h2 {
-    color: #7D263B;
-    font-size: 30px;
-    margin-bottom: 20px;
-}
-
-h3 {
-    font-size: 22px;
-    margin-bottom: 12px;
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
 a {
-    color: #7D263B;
+    color: #8F2638;
+    text-underline-offset: 4px;
 }
 
 a:hover {
-    text-decoration: underline;
+    text-decoration: none;
 }
 
-/* A borda mostra qual controle está selecionado ao usar a tecla Tab. */
+/* Contorno para quem usa Tab no teclado. */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-    outline: 3px solid #37434A;
+    outline: 3px solid #B47500;
     outline-offset: 4px;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
+h1, h2, h3 {
+    line-height: 1.15;
 }
 
-/* As seções têm espaço em cima e embaixo para separar os assuntos. */
+h2 {
+    font-size: 34px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
 .secao {
-    padding: 48px 0;
+    padding: 64px 0;
 }
 
-/* A marca fica no topo e o menu ocupa uma faixa separada. */
-#topo {
-    background-color: #FFFFFF;
-}
-
-.faixa-menu {
-    background-color: #37434A;
-    border-bottom: 3px solid #E6B84A;
-}
-
-.cabecalho-conteudo p {
+.linha-fina {
     font-size: 16px;
-    color: #5A5557;
+    font-weight: 500;
+    margin-bottom: 18px;
 }
 
-.cabecalho-conteudo {
+/* Cabeçalho claro e menu simples. */
+#topo {
+    background-color: #FAF9F6;
+    border-bottom: 1px solid #DAD7D0;
+}
+
+.cabecalho {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 24px;
-    padding: 18px 0;
+    padding: 24px 0;
 }
 
 .marca {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #7D263B;
-    text-decoration: none;
-    font-size: 30px;
+    color: #20272C;
+    font-size: 28px;
     font-weight: 700;
-}
-
-.marca img {
-    width: 40px;
+    text-decoration: none;
 }
 
 .marca span {
-    font-size: 17px;
     font-weight: 400;
+    font-size: 19px;
 }
 
 .menu {
     display: flex;
     flex-wrap: wrap;
-    gap: 32px;
+    gap: 28px;
     list-style: none;
-    padding-top: 12px;
-    padding-bottom: 12px;
+    font-size: 17px;
 }
 
 .menu a {
-    color: #FFFFFF;
+    color: #20272C;
     text-decoration: none;
 }
 
 .menu a:hover {
-    color: #E6B84A;
+    color: #8F2638;
     text-decoration: underline;
 }
 
-/* A apresentação tem texto de um lado e a imagem do outro. */
-.hero {
-    padding: 32px 0;
-    border-bottom: 1px solid #D9D3D5;
+/* Na abertura, a foto ocupa mais espaço do que o texto. */
+.apresentacao {
+    background-color: #20272C;
+    color: #FAF9F6;
 }
 
-.hero-conteudo {
+.abertura {
     display: flex;
     align-items: center;
     gap: 48px;
+    padding: 54px 0;
 }
 
-.hero-texto {
+.texto-abertura {
     flex: 1;
 }
 
-h1 {
-    font-size: 36px;
-    color: #7D263B;
-    margin-bottom: 18px;
+.texto-abertura .linha-fina {
+    color: #F0C760;
 }
 
-.hero-texto p {
+h1 {
+    font-size: 56px;
+    font-weight: 600;
+    letter-spacing: -1px;
     margin-bottom: 24px;
 }
 
-.hero-imagem {
-    width: 32%;
-    background-color: #F3F0F1;
-    border-bottom: 4px solid #E6B84A;
+.texto-abertura > p {
+    margin-bottom: 24px;
 }
 
-/* A mesma classe serve para o link de orçamento e para os botões do formulário. */
+.foto-abertura {
+    flex: 1.15;
+    min-width: 0;
+}
+
+.foto-abertura img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+}
+
+.foto-abertura figcaption {
+    font-size: 14px;
+    padding-top: 12px;
+    color: #CECFCB;
+}
+
 .botao {
     display: inline-block;
-    background-color: #7D263B;
-    color: #FFFFFF;
-    padding: 10px 20px;
-    border: 1px solid #7D263B;
-    border-radius: 4px;
+    background-color: #F0C760;
+    color: #20272C;
     font: inherit;
     font-weight: 600;
+    padding: 12px 24px;
+    border: 1px solid #F0C760;
+    border-radius: 2px;
     text-decoration: none;
     cursor: pointer;
 }
 
 .botao:hover {
-    background-color: #602033;
-    text-decoration: none;
+    background-color: #F7D887;
+    border-color: #F7D887;
 }
 
-/* Sobre a loja e etapas do atendimento dividem a mesma linha. */
-#sobre {
-    background-color: #F3F0F1;
+.titulo-secao {
+    margin-bottom: 30px;
 }
 
-.sobre-conteudo {
-    display: flex;
-    gap: 40px;
-}
-
-.sobre-texto {
-    flex: 1;
-}
-
-.passos {
-    flex: 1;
-    padding-left: 24px;
-    border-left: 3px solid #E6B84A;
-}
-
-.passos ol {
-    padding-left: 26px;
-}
-
-.passos li {
-    margin-bottom: 5px;
-}
-
-/* Flex divide o espaço entre os três cartões de serviços. */
-.secao-clara {
-    background-color: #FFFFFF;
-}
-
+/* Flex organiza os serviços em três colunas. */
 .cards {
-    display: flex;
-    gap: 20px;
-}
-
-.card {
-    flex: 1;
-    padding: 20px;
-    background-color: #F3F0F1;
-    border: 1px solid #D9D3D5;
-}
-
-.card img {
-    width: 36px;
-    margin-bottom: 8px;
-}
-
-.card ul {
-    padding-left: 20px;
-}
-
-/* Collapse junta as bordas das células. */
-.titulo-precos p {
-    font-size: 16px;
-    margin-bottom: 16px;
-}
-
-.tabela-container {
-    overflow-x: auto;
-}
-
-.tabela {
-    width: 100%;
-    border-collapse: collapse;
-    text-align: left;
-}
-
-.tabela caption {
-    text-align: left;
-    font-size: 16px;
-    margin-bottom: 10px;
-}
-
-.tabela th,
-.tabela td {
-    padding: 12px 16px;
-    border: 1px solid #D9D3D5;
-}
-
-.tabela thead {
-    color: #FFFFFF;
-    background-color: #37434A;
-}
-
-.tabela tbody th {
-    font-weight: 500;
-}
-
-.tabela tfoot {
-    background-color: #E6B84A;
-    font-weight: 600;
-}
-
-/* Os dois grupos de campos ficam lado a lado usando Flexbox. */
-.contato {
-    background-color: #FFFFFF;
-}
-
-.campos-formulario {
     display: flex;
     gap: 24px;
 }
 
-.contato-texto {
-    margin-bottom: 24px;
+.card {
+    flex: 1;
+    min-width: 0;
+    background-color: #FFFFFF;
+    border: 1px solid #DEDAD3;
 }
 
-.aviso {
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-texto {
+    padding: 24px;
+}
+
+.card-texto h3 {
+    color: #8F2638;
+}
+
+.card ul {
+    padding-left: 20px;
+    font-size: 17px;
+}
+
+.card li {
+    margin-bottom: 5px;
+}
+
+/* Sobre: uma faixa vinho separa esta parte das fotos e dos preços. */
+.sobre {
+    background-color: #782838;
+    color: #FFFFFF;
+}
+
+.sobre-conteudo {
+    display: flex;
+    gap: 70px;
+}
+
+.sobre-texto,
+.atendimento {
+    flex: 1;
+}
+
+.sobre .linha-fina {
+    color: #F0C760;
+}
+
+.nota {
     font-size: 15px;
-    margin-top: 10px;
-    color: #5A5557;
+    margin-top: 18px;
+}
+
+.atendimento {
+    border-left: 1px solid #B3727D;
+    padding-left: 32px;
+}
+
+.atendimento ol {
+    padding-left: 22px;
+}
+
+.atendimento li {
+    margin-bottom: 14px;
+}
+
+/* Texto à esquerda e tabela à direita no computador. */
+.precos-conteudo {
+    display: flex;
+    gap: 48px;
+}
+
+.texto-precos {
+    flex: 0.7;
+}
+
+.destaque-preco {
+    margin-top: 22px;
+    padding-left: 14px;
+    border-left: 4px solid #C4931B;
+    font-weight: 600;
+}
+
+.area-tabela {
+    flex: 1.3;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    text-align: left;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+th, td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #DAD7D0;
+}
+
+thead {
+    background-color: #EAE7DF;
+}
+
+tbody th {
+    font-weight: 500;
+}
+
+tfoot {
+    font-size: 14px;
+    color: #5D5C57;
+}
+
+/* Formulário com dois grupos de campos. */
+.contato {
+    border-top: 1px solid #DAD7D0;
+    background-color: #EEEBE4;
+}
+
+.grupos-formulario {
+    display: flex;
+    gap: 28px;
 }
 
 fieldset {
     flex: 1;
     min-width: 0;
-    background-color: #F7F6F6;
-    border: 1px solid #B9ACB0;
-    border-radius: 4px;
-    padding: 20px;
-    margin-bottom: 22px;
+    padding: 24px;
+    border: 1px solid #C6C0B6;
 }
 
 legend {
-    padding: 0 8px;
+    padding: 0 10px;
+    font-size: 20px;
     font-weight: 600;
-    color: #7D263B;
 }
 
-/* Block coloca a etiqueta em uma linha antes do campo. */
 label,
 .rotulo {
     display: block;
-    font-size: 16px;
-    font-weight: 600;
     margin-bottom: 6px;
+    font-size: 16px;
+    font-weight: 500;
 }
 
 input,
 select,
 textarea {
     width: 100%;
-    padding: 10px;
-    margin-bottom: 16px;
-    border: 1px solid #B7B1B3;
-    border-radius: 3px;
+    padding: 12px;
+    margin-bottom: 18px;
+    color: #20272C;
     background-color: #FFFFFF;
-    color: #293238;
+    border: 1px solid #B8B2A7;
+    border-radius: 2px;
     font: inherit;
     font-size: 16px;
 }
 
-/* Permite aumentar somente a altura da caixa de mensagem. */
 textarea {
     resize: vertical;
     margin-bottom: 0;
 }
 
-.radios {
+.opcoes {
     display: flex;
     gap: 24px;
     margin-bottom: 16px;
 }
 
-.radios label {
-    font-weight: 400;
-}
-
-.radios input {
+.opcoes input {
     width: auto;
-    margin: 0 4px 0 0;
+    margin: 0 5px 0 0;
 }
 
-.acoes {
+.botoes {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 14px;
+    margin-top: 24px;
 }
 
-.botao-secundario {
-    background-color: #FFFFFF;
-    color: #293238;
-    border-color: #B7B1B3;
+.botao-claro {
+    background-color: transparent;
+    border-color: #79766F;
 }
 
-.botao-secundario:hover {
-    background-color: #E9E5E6;
+.botao-claro:hover {
+    background-color: #DFDBD2;
+    border-color: #79766F;
 }
 
-/* Rodapé com os links de contato e o nome do aluno. */
-.rodape {
-    padding: 26px 0;
-    background-color: #F3F0F1;
-    border-top: 2px solid #7D263B;
-    color: #293238;
+/* Rodapé e créditos das fotografias usadas. */
+footer {
+    background-color: #20272C;
+    color: #FAF9F6;
+    padding: 32px 0;
     font-size: 16px;
 }
 
-.rodape-conteudo {
+.rodape {
     display: flex;
     justify-content: space-between;
+    gap: 24px;
     align-items: center;
+}
+
+.links-rodape {
+    display: flex;
+    flex-wrap: wrap;
     gap: 24px;
 }
 
-.rodape-conteudo div {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 18px;
+footer a {
+    color: #F0C760;
 }
 
-.rodape a {
-    color: #7D263B;
+.creditos {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid #505659;
+    font-size: 14px;
+    color: #CECFCB;
 }
 
-/* Em telas menores, muda as linhas de Flexbox para colunas. */
+/* No celular, os grupos passam para uma coluna. */
 @media (max-width: 768px) {
-    .cabecalho-conteudo,
-    .hero-conteudo,
+    .cabecalho,
+    .abertura,
     .cards,
     .sobre-conteudo,
-    .campos-formulario,
-    .rodape-conteudo {
+    .precos-conteudo,
+    .grupos-formulario,
+    .rodape {
         flex-direction: column;
     }
 
+    .cabecalho {
+        padding: 18px 0;
+        gap: 16px;
+    }
+
     .menu {
+        gap: 12px 22px;
         justify-content: center;
-        gap: 10px 20px;
-        font-size: 16px;
+    }
+
+    .abertura {
+        align-items: stretch;
+        gap: 30px;
+        padding: 38px 0;
     }
 
     h1 {
-        font-size: 32px;
+        font-size: 42px;
     }
 
     h2 {
-        font-size: 26px;
+        font-size: 28px;
     }
 
-    .hero-imagem {
-        width: 60%;
-        max-width: 220px;
-    }
-
-    .hero-texto {
-        text-align: center;
-    }
-
-    .sobre-conteudo {
-        gap: 24px;
-    }
-
-    .campos-formulario {
-        gap: 0;
-    }
-
-    .cabecalho-conteudo {
-        gap: 8px;
+    .foto-abertura img {
+        height: 250px;
     }
 
     .secao {
-        padding: 32px 0;
+        padding: 40px 0;
     }
 
-    .tabela th,
-    .tabela td {
-        padding: 10px 8px;
-        font-size: 15px;
+    .card img {
+        height: 220px;
+    }
+
+    .sobre-conteudo,
+    .precos-conteudo {
+        gap: 28px;
+    }
+
+    .atendimento {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .grupos-formulario {
+        gap: 22px;
     }
 
     fieldset {
-        padding: 16px;
+        padding: 18px;
+    }
+
+    th, td {
+        padding: 12px 8px;
+    }
+
+    .rodape {
+        align-items: flex-start;
     }
 }
