@@ -21,8 +21,12 @@
                 <img src="img/logo.svg" alt="Símbolo da Pulso Informática" width="44" height="44">
                 pulso<span>informática</span>
             </a>
+            <p>Computadores, peças e assistência</p>
+
+        </div>
+        <div class="faixa-menu">
             <nav aria-label="Menu principal">
-                <ul class="menu">
+                <ul class="container menu">
                     <li><a href="#sobre">A loja</a></li>
                     <li><a href="#servicos">Serviços</a></li>
                     <li><a href="#precos">Preços</a></li>
@@ -35,29 +39,11 @@
         <!-- Apresentação da loja -->
         <section class="hero">
             <div class="container hero-conteudo">
+                <img class="hero-imagem" src="img/hero.svg" alt="Computador de mesa em tons de vinho e grafite com monitor, teclado e detalhes em amarelo-mostarda" width="640" height="520">
                 <div class="hero-texto">
                     <h1>Montagem e manutenção de computadores</h1>
                     <p>Montamos e cuidamos de computadores para <strong>estudar, trabalhar ou jogar</strong>. Veja nossos serviços e peça um <em>orçamento gratuito</em>.</p>
                     <a href="#contato" class="botao">Pedir orçamento</a>
-                </div>
-                <img class="hero-imagem" src="img/hero.svg" alt="Computador de mesa em tons de vinho e grafite com monitor, teclado e detalhes em amarelo-mostarda" width="640" height="520">
-            </div>
-        </section>
-        <!-- Sobre a loja e etapas do atendimento -->
-        <section id="sobre" class="secao">
-            <div class="container sobre-conteudo">
-                <div class="sobre-texto">
-                    <h2>Sobre a Pulso Informática</h2>
-                    <p>A Pulso é uma loja fictícia de informática criada por Lucas para o projeto final de Programação Web. A loja oferece montagem de PCs, instalação de peças e manutenção de computadores.</p>
-                </div>
-                <div class="passos">
-                    <h3>Como funciona o atendimento</h3>
-                    <ol>
-                        <li>Conte como você usa seu computador.</li>
-                        <li>Receba uma sugestão de peças ou serviços.</li>
-                        <li>Confira os valores e aprove o orçamento.</li>
-                        <li>Retire seu equipamento configurado e testado.</li>
-                    </ol>
                 </div>
             </div>
         </section>
@@ -145,6 +131,24 @@
                 </div>
             </div>
         </section>
+        <!-- Sobre a loja e etapas do atendimento -->
+        <section id="sobre" class="secao">
+            <div class="container sobre-conteudo">
+                <div class="sobre-texto">
+                    <h2>Sobre a Pulso Informática</h2>
+                    <p>A Pulso é uma loja fictícia de informática criada por Lucas para o projeto final de Programação Web. A loja oferece montagem de PCs, instalação de peças e manutenção de computadores.</p>
+                </div>
+                <div class="passos">
+                    <h3>Como funciona o atendimento</h3>
+                    <ol>
+                        <li>Conte como você usa seu computador.</li>
+                        <li>Receba uma sugestão de peças ou serviços.</li>
+                        <li>Confira os valores e aprove o orçamento.</li>
+                        <li>Retire seu equipamento configurado e testado.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
         <section id="contato" class="secao contato">
             <div class="container contato-conteudo">
                 <div class="contato-texto">
@@ -154,34 +158,37 @@
                 </div>
                 <!-- O envio mostra um aviso de teste. Return false mantém a página aberta. -->
                 <form class="formulario" onsubmit="alert('Teste concluído! Você preencheu o pedido de orçamento.'); return false;">
-                    <!-- O for de cada label corresponde ao id do campo. -->
-                    <fieldset>
-                        <legend>Seus dados</legend>
-                        <label for="nome">Nome</label>
-                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
-                        <label for="senha">Senha de teste</label>
-                        <input type="password" id="senha" name="senha" minlength="6" placeholder="No mínimo 6 caracteres" required autocomplete="off">
-                    </fieldset>
-                    <fieldset>
-                        <legend>Sobre o serviço</legend>
-                        <label for="servico">O que você procura?</label>
-                        <select id="servico" name="servico">
-                            <option value="montagem">Montagem de computador</option>
-                            <option value="upgrade">Upgrade de componentes</option>
-                            <option value="manutencao">Manutenção</option>
-                        </select>
-                        <p class="rotulo">Qual é a urgência?</p>
-                        <!-- O mesmo name permite escolher só uma urgência. -->
-                        <div class="radios">
-                            <label for="normal"><input type="radio" id="normal" name="urgencia" value="normal" checked> Normal</label>
-                            <label for="urgente"><input type="radio" id="urgente" name="urgencia" value="urgente"> Urgente</label>
-                        </div>
-                        <label for="mensagem">Descreva o que você precisa</label>
-                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como você usa o computador? O que gostaria de melhorar?" required></textarea>
-                    </fieldset>
-                    <!-- Submit envia; reset limpa os campos. -->
+                    <!-- No computador os grupos ficam lado a lado. No celular ficam em coluna. -->
+                    <div class="campos-formulario">
+                        <!-- O for de cada label corresponde ao id do campo. -->
+                        <fieldset>
+                            <legend>Seus dados</legend>
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+                            <label for="senha">Senha de teste</label>
+                            <input type="password" id="senha" name="senha" minlength="6" placeholder="No mínimo 6 caracteres" required autocomplete="off">
+                        </fieldset>
+                        <fieldset>
+                            <legend>Sobre o serviço</legend>
+                            <label for="servico">O que você procura?</label>
+                            <select id="servico" name="servico">
+                                <option value="montagem">Montagem de computador</option>
+                                <option value="upgrade">Upgrade de componentes</option>
+                                <option value="manutencao">Manutenção</option>
+                            </select>
+                            <p class="rotulo">Qual é a urgência?</p>
+                            <!-- O mesmo name permite escolher só uma urgência. -->
+                            <div class="radios">
+                                <label for="normal"><input type="radio" id="normal" name="urgencia" value="normal" checked> Normal</label>
+                                <label for="urgente"><input type="radio" id="urgente" name="urgencia" value="urgente"> Urgente</label>
+                            </div>
+                            <label for="mensagem">Descreva o que você precisa</label>
+                            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como você usa o computador? O que gostaria de melhorar?" required></textarea>
+                        </fieldset>
+                    </div>
+                    <!-- Submit envia e reset limpa os campos. -->
                     <div class="acoes">
                         <button type="submit" class="botao">Simular orçamento</button>
                         <button type="reset" class="botao botao-secundario">Limpar</button>

@@ -63,11 +63,19 @@ img {
     padding: 48px 0;
 }
 
-/* Cabeçalho na cor vinho. Flex coloca a marca e o menu lado a lado. */
+/* A marca fica no topo e o menu ocupa uma faixa separada. */
 #topo {
-    background-color: #7D263B;
-    border-bottom: 5px solid #E6B84A;
-    color: #FFFFFF;
+    background-color: #FFFFFF;
+}
+
+.faixa-menu {
+    background-color: #37434A;
+    border-bottom: 3px solid #E6B84A;
+}
+
+.cabecalho-conteudo p {
+    font-size: 16px;
+    color: #5A5557;
 }
 
 .cabecalho-conteudo {
@@ -82,7 +90,7 @@ img {
     display: flex;
     align-items: center;
     gap: 10px;
-    color: #FFFFFF;
+    color: #7D263B;
     text-decoration: none;
     font-size: 30px;
     font-weight: 700;
@@ -100,8 +108,10 @@ img {
 .menu {
     display: flex;
     flex-wrap: wrap;
-    gap: 24px;
+    gap: 32px;
     list-style: none;
+    padding-top: 12px;
+    padding-bottom: 12px;
 }
 
 .menu a {
@@ -116,15 +126,14 @@ img {
 
 /* A apresentação tem texto de um lado e a imagem do outro. */
 .hero {
-    background-color: #F3F0F1;
-    padding: 36px 0;
+    padding: 32px 0;
     border-bottom: 1px solid #D9D3D5;
 }
 
 .hero-conteudo {
     display: flex;
     align-items: center;
-    gap: 36px;
+    gap: 48px;
 }
 
 .hero-texto {
@@ -132,7 +141,7 @@ img {
 }
 
 h1 {
-    font-size: 40px;
+    font-size: 36px;
     color: #7D263B;
     margin-bottom: 18px;
 }
@@ -142,16 +151,18 @@ h1 {
 }
 
 .hero-imagem {
-    width: 38%;
+    width: 32%;
+    background-color: #F3F0F1;
+    border-bottom: 4px solid #E6B84A;
 }
 
 /* A mesma classe serve para o link de orçamento e para os botões do formulário. */
 .botao {
     display: inline-block;
-    background-color: #E6B84A;
-    color: #293238;
+    background-color: #7D263B;
+    color: #FFFFFF;
     padding: 10px 20px;
-    border: 1px solid #9A741F;
+    border: 1px solid #7D263B;
     border-radius: 4px;
     font: inherit;
     font-weight: 600;
@@ -160,17 +171,28 @@ h1 {
 }
 
 .botao:hover {
-    background-color: #F2CD76;
+    background-color: #602033;
     text-decoration: none;
 }
 
-/* Sobre a loja: parágrafo e lista aparecem um abaixo do outro. */
+/* Sobre a loja e etapas do atendimento dividem a mesma linha. */
+#sobre {
+    background-color: #F3F0F1;
+}
+
+.sobre-conteudo {
+    display: flex;
+    gap: 40px;
+}
+
 .sobre-texto {
-    max-width: 850px;
+    flex: 1;
 }
 
 .passos {
-    margin-top: 24px;
+    flex: 1;
+    padding-left: 24px;
+    border-left: 3px solid #E6B84A;
 }
 
 .passos ol {
@@ -183,7 +205,7 @@ h1 {
 
 /* Flex divide o espaço entre os três cartões de serviços. */
 .secao-clara {
-    background-color: #F5F5F5;
+    background-color: #FFFFFF;
 }
 
 .cards {
@@ -193,24 +215,14 @@ h1 {
 
 .card {
     flex: 1;
-    padding: 24px;
-    background-color: #FFFFFF;
-    border: 1px solid #DCDCDC;
-    border-top: 5px solid #7D263B;
-    border-radius: 4px;
-}
-
-.card-upgrades {
-    border-top-color: #E6B84A;
-}
-
-.card-manutencao {
-    border-top-color: #37434A;
+    padding: 20px;
+    background-color: #F3F0F1;
+    border: 1px solid #D9D3D5;
 }
 
 .card img {
-    width: 44px;
-    margin-bottom: 12px;
+    width: 36px;
+    margin-bottom: 8px;
 }
 
 .card ul {
@@ -247,7 +259,7 @@ h1 {
 
 .tabela thead {
     color: #FFFFFF;
-    background-color: #7D263B;
+    background-color: #37434A;
 }
 
 .tabela tbody th {
@@ -259,13 +271,14 @@ h1 {
     font-weight: 600;
 }
 
-/* O formulário fica centralizado e os fieldsets agrupam os campos. */
+/* Os dois grupos de campos ficam lado a lado usando Flexbox. */
 .contato {
-    background-color: #F5F5F5;
+    background-color: #FFFFFF;
 }
 
-.contato-conteudo {
-    max-width: 760px;
+.campos-formulario {
+    display: flex;
+    gap: 24px;
 }
 
 .contato-texto {
@@ -279,7 +292,9 @@ h1 {
 }
 
 fieldset {
+    flex: 1;
     min-width: 0;
+    background-color: #F7F6F6;
     border: 1px solid #B9ACB0;
     border-radius: 4px;
     padding: 20px;
@@ -344,6 +359,7 @@ textarea {
 
 .botao-secundario {
     background-color: #FFFFFF;
+    color: #293238;
     border-color: #B7B1B3;
 }
 
@@ -354,8 +370,9 @@ textarea {
 /* Rodapé com os links de contato e o nome do aluno. */
 .rodape {
     padding: 26px 0;
-    background-color: #7D263B;
-    color: #FFFFFF;
+    background-color: #F3F0F1;
+    border-top: 2px solid #7D263B;
+    color: #293238;
     font-size: 16px;
 }
 
@@ -373,7 +390,7 @@ textarea {
 }
 
 .rodape a {
-    color: #E6B84A;
+    color: #7D263B;
 }
 
 /* Em telas menores, muda as linhas de Flexbox para colunas. */
@@ -381,6 +398,8 @@ textarea {
     .cabecalho-conteudo,
     .hero-conteudo,
     .cards,
+    .sobre-conteudo,
+    .campos-formulario,
     .rodape-conteudo {
         flex-direction: column;
     }
@@ -400,8 +419,24 @@ textarea {
     }
 
     .hero-imagem {
-        width: 80%;
-        max-width: 340px;
+        width: 60%;
+        max-width: 220px;
+    }
+
+    .hero-texto {
+        text-align: center;
+    }
+
+    .sobre-conteudo {
+        gap: 24px;
+    }
+
+    .campos-formulario {
+        gap: 0;
+    }
+
+    .cabecalho-conteudo {
+        gap: 8px;
     }
 
     .secao {
