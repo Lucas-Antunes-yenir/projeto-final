@@ -1,236 +1,247 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <!-- Informações da página -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projeto escolar da Pulso Informática. Montagem de computadores, upgrades e manutenção com orçamento gratuito.">
-    <title>Pulso Informática | Computadores e manutenção</title>
-    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projeto escolar da Pulso Informática. Montagem de computadores, upgrades e manutenção com orçamento gratuito.">
+  <title>Pulso Informática | Computadores e manutenção</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
 
-    <!-- Fonte e CSS externo -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
+  <!-- Fonte e CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <header id="topo">
-        <div class="container cabecalho">
-            <a href="#topo" class="marca">
-                <img src="img/logo.svg" alt="Logo da Pulso Informática" width="42" height="42">
-                Pulso <span>Informática</span>
-            </a>
-            <!-- O # indica a seção que será aberta na mesma página. -->
-            <nav aria-label="Menu principal">
-                <ul class="menu">
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#sobre">A loja</a></li>
-                    <li><a href="#precos">Preços</a></li>
-                    <li><a href="#contato">Orçamento</a></li>
-                </ul>
-            </nav>
+  <header id="topo">
+    <div class="container cabecalho">
+      <a href="#topo" class="marca">
+        <img src="img/logo.svg" alt="Logo da Pulso Informática" width="42" height="42">
+        Pulso <span>Informática</span>
+      </a>
+
+      <!-- Menu para navegar pelas partes da página -->
+      <nav aria-label="Menu principal">
+        <ul class="menu">
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">A loja</a></li>
+          <li><a href="#precos">Preços</a></li>
+          <li><a href="#contato">Orçamento</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Apresentação da loja -->
+    <section class="apresentacao">
+      <div class="container abertura">
+        <div class="texto-abertura">
+          <p class="linha-fina">Montagem e assistência técnica</p>
+          <h1>Monte seu PC.<br>Cuide do que já tem.</h1>
+          <p>
+            Da escolha das peças à manutenção, ajudamos a preparar seu computador para
+            <strong>estudar, trabalhar ou jogar</strong>. Comece com um
+            <em>orçamento gratuito</em>.
+          </p>
+          <a class="botao" href="#contato">Pedir orçamento</a>
         </div>
-    </header>
+        <figure class="foto-abertura">
+          <img src="img/computador.jpg" alt="Gabinete de computador preto com painel lateral de vidro" width="1400" height="933">
+          <figcaption>Montagem de PCs e instalação de componentes</figcaption>
+        </figure>
+      </div>
+    </section>
 
-    <main>
-        <!-- Apresentação: texto e foto ficam lado a lado no computador. -->
-        <section class="apresentacao">
-            <div class="container abertura">
-                <div class="texto-abertura">
-                    <p class="linha-fina">Montagem e assistência técnica</p>
-                    <h1>Monte seu PC.<br>Cuide do que já tem.</h1>
-                    <p>Da escolha das peças à manutenção, ajudamos a preparar seu computador para <strong>estudar, trabalhar ou jogar</strong>. Comece com um <em>orçamento gratuito</em>.</p>
-                    <a class="botao" href="#contato">Pedir orçamento</a>
-                </div>
-                <figure class="foto-abertura">
-                    <img src="img/computador.jpg" alt="Gabinete de computador preto com painel lateral de vidro" width="1400" height="933">
-                    <figcaption>Montagem de PCs e instalação de componentes</figcaption>
-                </figure>
-            </div>
-        </section>
-
-        <!-- Três serviços, cada um com três itens. -->
-        <section id="servicos" class="secao">
-            <div class="container">
-                <div class="titulo-secao">
-                    <h2>O que fazemos</h2>
-                    <p>Escolha o serviço que seu computador precisa.</p>
-                </div>
-                <div class="cards">
-                    <article class="card">
-                        <img src="img/gabinete.jpg" alt="Processador, placa de vídeo e cabos dentro de um computador" loading="lazy" width="1400" height="933">
-                        <div class="card-texto">
-                            <h3>Montagem de PC</h3>
-                            <ul>
-                                <li>Ajuda na escolha das peças</li>
-                                <li>Montagem do computador</li>
-                                <li>Configuração e testes</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="card">
-                        <img src="img/componentes.jpg" alt="Detalhes dos componentes eletrônicos de uma placa-mãe" loading="lazy" width="1400" height="933">
-                        <div class="card-texto">
-                            <h3>Upgrades</h3>
-                            <ul>
-                                <li>Instalação de SSD</li>
-                                <li>Expansão de memória RAM</li>
-                                <li>Troca de componentes</li>
-                            </ul>
-                        </div>
-                    </article>
-                    <article class="card">
-                        <img src="img/computador.jpg" alt="Computador de mesa com ventoinhas na parte frontal do gabinete" loading="lazy" width="1400" height="933">
-                        <div class="card-texto">
-                            <h3>Manutenção</h3>
-                            <ul>
-                                <li>Limpeza interna</li>
-                                <li>Formatação do sistema</li>
-                                <li>Diagnóstico de problemas</li>
-                            </ul>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- A tabela é dividida em cabeçalho, corpo e rodapé. -->
-        <section id="precos" class="secao">
-            <div class="container precos-conteudo">
-                <div class="texto-precos">
-                    <p class="linha-fina">Serviços e valores</p>
-                    <h2>Quanto custa?</h2>
-                    <p>Os valores abaixo são exemplos do projeto. Peças são cobradas à parte.</p>
-                    <p class="destaque-preco">Diagnóstico e orçamento gratuitos.</p>
-                </div>
-                <div class="area-tabela">
-                    <table>
-                        <caption>Tabela de serviços da Pulso</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Serviço</th>
-                                <th scope="col">Prazo</th>
-                                <th scope="col">Preço</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <th scope="row">Diagnóstico</th>
-                                <td>1 dia útil</td>
-                                <td>Grátis</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Formatação</th>
-                                <td>1 dia útil</td>
-                                <td>R$ 120</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Instalação de SSD</th>
-                                <td>2 dias úteis</td>
-                                <td>R$ 90 + peça</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Montagem de PC</th>
-                                <td>3 dias úteis</td>
-                                <td>R$ 250 + peças</td>
-                            </tr>
-                        </tbody>
-                        <tfoot>
-                            <tr>
-                                <!-- Esta célula ocupa as três colunas. -->
-                                <td colspan="3">Consulte a disponibilidade das peças antes de aprovar.</td>
-                            </tr>
-                        </tfoot>
-                    </table>
-                </div>
-            </div>
-        </section>
-
-        <section id="sobre" class="secao sobre">
-            <div class="container sobre-conteudo">
-                <div class="sobre-texto">
-                    <p class="linha-fina">Sobre a loja</p>
-                    <h2>Antes de trocar de computador, vale conversar.</h2>
-                    <p>A Pulso Informática atende quem precisa montar um computador ou melhorar o equipamento que já usa. A proposta é entender sua necessidade e explicar as opções antes de fazer o serviço.</p>
-                    <p class="nota">Loja fictícia criada por Lucas para o projeto final de Programação Web.</p>
-                </div>
-                <div class="atendimento">
-                    <h3>Como é o atendimento</h3>
-                    <ol>
-                        <li>Você conta o que precisa ou descreve o problema.</li>
-                        <li>A loja avalia o equipamento e prepara o orçamento.</li>
-                        <li>Você confere os valores e aprova o serviço.</li>
-                        <li>O computador é entregue configurado e testado.</li>
-                    </ol>
-                </div>
-            </div>
-        </section>
-
-        <section id="contato" class="secao contato">
-            <div class="container">
-                <div class="titulo-secao">
-                    <h2>Vamos ver seu computador?</h2>
-                    <p>Preencha um pedido de orçamento de exemplo.</p>
-                </div>
-                <!-- O formulário mostra uma confirmação local ao enviar. -->
-                <form onsubmit="alert('Pedido de teste preenchido! Esta é uma simulação da aula.'); return false;">
-                    <div class="grupos-formulario">
-                        <fieldset>
-                            <legend>Seus dados</legend>
-                            <!-- For e id iguais ligam a etiqueta ao campo. -->
-                            <label for="nome">Nome</label>
-                            <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-
-                            <label for="email">E-mail</label>
-                            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
-
-                            <label for="senha">Senha de teste</label>
-                            <input type="password" id="senha" name="senha" minlength="6" placeholder="No mínimo 6 caracteres" required autocomplete="off">
-                        </fieldset>
-                        <fieldset>
-                            <legend>Seu computador</legend>
-                            <label for="servico">Qual serviço você procura?</label>
-                            <select id="servico" name="servico">
-                                <option value="montagem">Montagem de PC</option>
-                                <option value="upgrade">Upgrade</option>
-                                <option value="manutencao">Manutenção</option>
-                            </select>
-
-                            <p class="rotulo">Urgência</p>
-                            <!-- O mesmo name permite marcar apenas uma opção. -->
-                            <div class="opcoes">
-                                <label for="normal"><input type="radio" id="normal" name="urgencia" value="normal" checked> Normal</label>
-                                <label for="urgente"><input type="radio" id="urgente" name="urgencia" value="urgente"> Urgente</label>
-                            </div>
-
-                            <label for="mensagem">O que você precisa?</label>
-                            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte o que acontece com o computador ou o que quer montar." required></textarea>
-                        </fieldset>
-                    </div>
-                    <p class="nota">Use dados fictícios e uma senha de exemplo. O formulário é uma demonstração escolar.</p>
-                    <div class="botoes">
-                        <button class="botao" type="submit">Testar pedido</button>
-                        <button class="botao botao-claro" type="reset">Limpar campos</button>
-                    </div>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container rodape">
-            <p><strong>Pulso Informática</strong><br>Projeto de Programação Web · Lucas</p>
-            <div class="links-rodape">
-                <a href="mailto:contato@pulso.example">E-mail de exemplo</a>
-                <a href="https://github.com/Lucas-Antunes-yenir" target="_blank" rel="noopener noreferrer">Meu GitHub</a>
-                <a href="#topo">Voltar ao topo</a>
-            </div>
+    <!-- Serviços -->
+    <section id="servicos" class="secao">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>O que fazemos</h2>
+          <p>Escolha o serviço que seu computador precisa.</p>
         </div>
-        <p class="container creditos">Fotografias de Anthony Roberts, Brecht Corbeel e Onur Binay no <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>.</p>
-    </footer>
+        <div class="cards">
+          <article class="card">
+            <img src="img/gabinete.jpg" alt="Processador, placa de vídeo e cabos dentro de um computador" loading="lazy" width="1400" height="933">
+            <div class="card-texto">
+              <h3>Montagem de PC</h3>
+              <p>Montamos um computador de acordo com o que você precisa para estudar, trabalhar ou jogar.</p>
+              <ul>
+                <li>Ajuda na escolha das peças</li>
+                <li>Montagem do computador</li>
+                <li>Configuração e testes</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/componentes.jpg" alt="Detalhes dos componentes eletrônicos de uma placa-mãe" loading="lazy" width="1400" height="933">
+            <div class="card-texto">
+              <h3>Upgrades</h3>
+              <p>Instalamos peças como SSD e memória RAM para deixar seu computador mais rápido e com mais espaço.</p>
+              <ul>
+                <li>Instalação de SSD</li>
+                <li>Expansão de memória RAM</li>
+                <li>Troca de componentes</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/computador.jpg" alt="Computador de mesa com ventoinhas na parte frontal do gabinete" loading="lazy" width="1400" height="933">
+            <div class="card-texto">
+              <h3>Manutenção</h3>
+              <p>Verificamos o computador para identificar problemas e cuidar dos componentes.</p>
+              <ul>
+                <li>Limpeza interna</li>
+                <li>Formatação do sistema</li>
+                <li>Diagnóstico de problemas</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <script src="js/script.js"></script>
+    <!-- Preços dos serviços -->
+    <section id="precos" class="secao">
+      <div class="container precos-conteudo">
+        <div class="texto-precos">
+          <p class="linha-fina">Serviços e valores</p>
+          <h2>Quanto custa?</h2>
+          <p>Os valores abaixo são exemplos do projeto. Peças são cobradas à parte.</p>
+          <p class="destaque-preco">Diagnóstico e orçamento gratuitos.</p>
+        </div>
+        <div class="area-tabela">
+          <table>
+            <caption>Tabela de serviços da Pulso</caption>
+            <thead>
+              <tr>
+                <th scope="col">Serviço</th>
+                <th scope="col">Prazo</th>
+                <th scope="col">Preço</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Diagnóstico</th>
+                <td>1 dia útil</td>
+                <td>Grátis</td>
+              </tr>
+              <tr>
+                <th scope="row">Formatação</th>
+                <td>1 dia útil</td>
+                <td>R$ 120</td>
+              </tr>
+              <tr>
+                <th scope="row">Instalação de SSD</th>
+                <td>2 dias úteis</td>
+                <td>R$ 90 + peça</td>
+              </tr>
+              <tr>
+                <th scope="row">Montagem de PC</th>
+                <td>3 dias úteis</td>
+                <td>R$ 250 + peças</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3">Consulte a disponibilidade das peças antes de aprovar.</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a loja e atendimento -->
+    <section id="sobre" class="secao sobre">
+      <div class="container sobre-conteudo">
+        <div class="sobre-texto">
+          <p class="linha-fina">Sobre a loja</p>
+          <h2>Antes de trocar de computador, vale conversar.</h2>
+          <p>
+            A Pulso Informática atende quem precisa montar um computador ou melhorar o
+            equipamento que já usa. A proposta é entender sua necessidade e explicar as
+            opções antes de fazer o serviço.
+          </p>
+          <p class="nota">Loja fictícia criada por Lucas para o projeto final de Programação Web.</p>
+        </div>
+        <div class="atendimento">
+          <h3>Como é o atendimento</h3>
+          <ol>
+            <li>Você conta o que precisa ou descreve o problema.</li>
+            <li>A loja avalia o equipamento e prepara o orçamento.</li>
+            <li>Você confere os valores e aprova o serviço.</li>
+            <li>O computador é entregue configurado e testado.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulário de orçamento -->
+    <section id="contato" class="secao contato">
+      <div class="container">
+        <div class="titulo-secao">
+          <h2>Vamos ver seu computador?</h2>
+          <p>Preencha um pedido de orçamento de exemplo.</p>
+        </div>
+        <form onsubmit="alert('Pedido de teste preenchido! Esta é uma simulação da aula.'); return false;">
+          <div class="grupos-formulario">
+            <fieldset>
+              <legend>Seus dados</legend>
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@exemplo.com" required>
+              <label for="senha">Senha de teste</label>
+              <input type="password" id="senha" name="senha" minlength="6" placeholder="No mínimo 6 caracteres" required autocomplete="off">
+            </fieldset>
+            <fieldset>
+              <legend>Seu computador</legend>
+              <label for="servico">Qual serviço você procura?</label>
+              <select id="servico" name="servico">
+                <option value="montagem">Montagem de PC</option>
+                <option value="upgrade">Upgrade</option>
+                <option value="manutencao">Manutenção</option>
+              </select>
+              <p class="rotulo">Urgência</p>
+              <div class="opcoes">
+                <label for="normal"><input type="radio" id="normal" name="urgencia" value="normal" checked> Normal</label>
+                <label for="urgente"><input type="radio" id="urgente" name="urgencia" value="urgente"> Urgente</label>
+              </div>
+              <label for="mensagem">O que você precisa?</label>
+              <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte o que acontece com o computador ou o que quer montar." required></textarea>
+            </fieldset>
+          </div>
+          <p class="nota">Use dados fictícios e uma senha de exemplo. O formulário é uma demonstração escolar.</p>
+          <div class="botoes">
+            <button class="botao" type="submit">Testar pedido</button>
+            <button class="botao botao-claro" type="reset">Limpar campos</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container rodape">
+      <p><strong>Pulso Informática</strong><br>Projeto de Programação Web · Lucas</p>
+      <div class="links-rodape">
+        <a href="mailto:contato@pulso.example">E-mail de exemplo</a>
+        <a href="https://github.com/Lucas-Antunes-yenir" target="_blank" rel="noopener noreferrer">Meu GitHub</a>
+        <a href="#topo">Voltar ao topo</a>
+      </div>
+    </div>
+    <p class="container creditos">
+      Fotografias de Anthony Roberts, Brecht Corbeel e Onur Binay no
+      <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>.
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+
 </body>
 </html>

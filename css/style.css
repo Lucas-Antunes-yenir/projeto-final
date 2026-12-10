@@ -1,38 +1,34 @@
 /* Reset: começa sem as margens padrão do navegador. */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-
 body {
-    background-color: #FAF9F6;
-    color: #20272C;
-    font-family: "Barlow", Arial, sans-serif;
-    font-size: 18px;
-    line-height: 1.6;
+  background-color: #FAF9F6;
+  color: #20272C;
+  font-family: "Barlow", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
 }
 
 /* A largura acompanha a tela, até o limite de 1100px. */
 .container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
 }
-
 img {
-    display: block;
-    max-width: 100%;
-    height: auto;
+  display: block;
+  max-width: 100%;
+  height: auto;
 }
-
 a {
-    color: #8F2638;
-    text-underline-offset: 4px;
+  color: #8F2638;
+  text-underline-offset: 4px;
 }
-
 a:hover {
-    text-decoration: none;
+  text-decoration: none;
 }
 
 /* Contorno para quem usa Tab no teclado. */
@@ -41,497 +37,419 @@ button:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-    outline: 3px solid #B47500;
-    outline-offset: 4px;
+  outline: 3px solid #B47500;
+  outline-offset: 4px;
 }
-
 h1, h2, h3 {
-    line-height: 1.15;
+  line-height: 1.15;
 }
-
 h2 {
-    font-size: 34px;
-    font-weight: 600;
-    margin-bottom: 16px;
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 16px;
 }
-
 h3 {
-    font-size: 24px;
-    font-weight: 600;
-    margin-bottom: 14px;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 14px;
 }
-
 .secao {
-    padding: 64px 0;
+  padding: 64px 0;
 }
-
 .linha-fina {
-    font-size: 16px;
-    font-weight: 500;
-    margin-bottom: 18px;
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 18px;
 }
 
 /* Cabeçalho claro com navegação simples. */
 #topo {
-    background-color: #FAF9F6;
-    border-bottom: 1px solid #DAD7D0;
+  background-color: #FAF9F6;
+  border-bottom: 1px solid #DAD7D0;
 }
-
 .cabecalho {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 24px;
-    padding: 24px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 0;
 }
-
 .marca {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: #20272C;
-    font-size: 28px;
-    font-weight: 700;
-    text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #20272C;
+  font-size: 28px;
+  font-weight: 700;
+  text-decoration: none;
 }
-
 .marca span {
-    font-weight: 400;
-    font-size: 19px;
+  font-weight: 400;
+  font-size: 19px;
 }
-
 .menu {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 28px;
-    list-style: none;
-    font-size: 17px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  list-style: none;
+  font-size: 17px;
 }
-
 .menu a {
-    color: #20272C;
-    text-decoration: none;
+  color: #20272C;
+  text-decoration: none;
 }
-
 .menu a:hover {
-    color: #8F2638;
-    text-decoration: underline;
+  color: #8F2638;
+  text-decoration: underline;
 }
 
 /* A abertura divide espaço entre a mensagem e a foto. */
 .apresentacao {
-    background-color: #20272C;
-    color: #FAF9F6;
+  background-color: #20272C;
+  color: #FAF9F6;
 }
-
 .abertura {
-    display: flex;
-    align-items: center;
-    gap: 48px;
-    padding: 54px 0;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 54px 0;
 }
-
 .texto-abertura {
-    flex: 1;
+  flex: 1;
 }
-
 .texto-abertura .linha-fina {
-    color: #F0C760;
+  color: #F0C760;
 }
-
 h1 {
-    font-size: 56px;
-    font-weight: 600;
-    letter-spacing: -1px;
-    margin-bottom: 24px;
+  font-size: 56px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  margin-bottom: 24px;
 }
-
 .texto-abertura > p {
-    margin-bottom: 24px;
+  margin-bottom: 24px;
 }
-
 .foto-abertura {
-    flex: 1.15;
-    min-width: 0;
+  flex: 1.15;
+  min-width: 0;
 }
-
 .foto-abertura img {
-    width: 100%;
-    height: 430px;
-    object-fit: cover;
-    border-radius: 180px 180px 4px 4px;
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 180px 180px 4px 4px;
 }
-
 .foto-abertura figcaption {
-    font-size: 14px;
-    padding-top: 12px;
-    color: #CECFCB;
+  font-size: 14px;
+  padding-top: 12px;
+  color: #CECFCB;
 }
-
 .botao {
-    display: inline-block;
-    background-color: #F0C760;
-    color: #20272C;
-    font: inherit;
-    font-weight: 600;
-    padding: 12px 24px;
-    border: 1px solid #F0C760;
-    border-radius: 24px;
-    text-decoration: none;
-    cursor: pointer;
+  display: inline-block;
+  background-color: #F0C760;
+  color: #20272C;
+  font: inherit;
+  font-weight: 600;
+  padding: 12px 24px;
+  border: 1px solid #F0C760;
+  border-radius: 24px;
+  text-decoration: none;
+  cursor: pointer;
 }
-
 .botao:hover {
-    background-color: #F7D887;
-    border-color: #F7D887;
+  background-color: #F7D887;
+  border-color: #F7D887;
 }
-
 .titulo-secao {
-    margin-bottom: 30px;
-    border-left: 5px solid #8F2638;
-    padding-left: 18px;
+  margin-bottom: 30px;
+  border-left: 5px solid #8F2638;
+  padding-left: 18px;
 }
 
 /* As opções de serviço ficam em linhas uma abaixo da outra. */
 .cards {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
-
 .card {
-    display: flex;
-    align-items: center;
-    min-width: 0;
-    background-color: #FFFFFF;
-    border: 1px solid #DEDAD3;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  background-color: #FFFFFF;
+  border: 1px solid #DEDAD3;
 }
-
 .card img {
-    width: 32%;
-    height: 190px;
-    object-fit: cover;
+  width: 32%;
+  height: 190px;
+  object-fit: cover;
 }
-
 .card-texto {
-    padding: 22px 30px;
+  padding: 22px 30px;
 }
-
 .card-texto h3 {
-    color: #8F2638;
+  color: #8F2638;
 }
-
 .card ul {
-    padding-left: 20px;
-    font-size: 17px;
+  padding-left: 20px;
+  font-size: 17px;
 }
-
 .card li {
-    margin-bottom: 5px;
-}
-
-/* Sobre: uma faixa vinho separa esta parte das fotos e dos preços. */
-.sobre {
-    background-color: #782838;
-    color: #FFFFFF;
-}
-
-.sobre-conteudo {
-    display: flex;
-    gap: 70px;
-}
-
-.sobre-texto,
-.atendimento {
-    flex: 1;
-}
-
-.sobre .linha-fina {
-    color: #F0C760;
-}
-
-.nota {
-    font-size: 15px;
-    margin-top: 18px;
-}
-
-.atendimento {
-    border-left: 1px solid #B3727D;
-    padding-left: 32px;
-}
-
-.atendimento ol {
-    padding-left: 22px;
-}
-
-.atendimento li {
-    margin-bottom: 14px;
+  margin-bottom: 5px;
 }
 
 /* A tabela ocupa a largura da seção, abaixo da explicação. */
 .precos-conteudo {
-    display: block;
+  display: block;
 }
-
 .texto-precos {
-    max-width: 700px;
-    margin-bottom: 28px;
+  max-width: 700px;
+  margin-bottom: 28px;
 }
-
 .destaque-preco {
-    margin-top: 22px;
-    padding-left: 14px;
-    border-left: 4px solid #C4931B;
-    font-weight: 600;
+  margin-top: 22px;
+  padding-left: 14px;
+  border-left: 4px solid #C4931B;
+  font-weight: 600;
 }
-
 .area-tabela {
-    min-width: 0;
-    overflow-x: auto;
+  min-width: 0;
+  overflow-x: auto;
 }
-
 table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 16px;
-    text-align: left;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  text-align: left;
 }
-
 caption {
-    text-align: left;
-    margin-bottom: 12px;
+  text-align: left;
+  margin-bottom: 12px;
 }
-
 th, td {
-    padding: 15px 12px;
-    border-bottom: 1px solid #DAD7D0;
+  padding: 15px 12px;
+  border-bottom: 1px solid #DAD7D0;
 }
-
 thead {
-    background-color: #EAE7DF;
+  background-color: #EAE7DF;
 }
-
 tbody th {
-    font-weight: 500;
+  font-weight: 500;
+}
+tfoot {
+  font-size: 14px;
+  color: #5D5C57;
 }
 
-tfoot {
-    font-size: 14px;
-    color: #5D5C57;
+/* Sobre a loja e etapas do atendimento. */
+.sobre {
+  background-color: #782838;
+  color: #FFFFFF;
+}
+.sobre-conteudo {
+  display: flex;
+  gap: 70px;
+}
+.sobre-texto,
+.atendimento {
+  flex: 1;
+}
+.sobre .linha-fina {
+  color: #F0C760;
+}
+.nota {
+  font-size: 15px;
+  margin-top: 18px;
+}
+.atendimento {
+  border-left: 1px solid #B3727D;
+  padding-left: 32px;
+}
+.atendimento ol {
+  padding-left: 22px;
+}
+.atendimento li {
+  margin-bottom: 14px;
 }
 
 /* Formulário com dois grupos de campos. */
 .contato {
-    border-top: 1px solid #DAD7D0;
-    background-color: #EEEBE4;
+  border-top: 1px solid #DAD7D0;
+  background-color: #EEEBE4;
 }
-
 .contato > .container {
-    display: flex;
-    align-items: flex-start;
-    gap: 48px;
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
 }
-
 .contato .titulo-secao {
-    flex: 0.75;
-    margin-top: 30px;
+  flex: 0.75;
+  margin-top: 30px;
 }
-
 .contato form {
-    flex: 1.25;
-    min-width: 0;
+  flex: 1.25;
+  min-width: 0;
 }
-
 .grupos-formulario {
-    display: flex;
-    gap: 28px;
+  display: flex;
+  gap: 28px;
 }
-
 fieldset {
-    flex: 1;
-    min-width: 0;
-    padding: 24px;
-    border: 1px solid #C6C0B6;
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #C6C0B6;
 }
-
 legend {
-    padding: 0 10px;
-    font-size: 20px;
-    font-weight: 600;
+  padding: 0 10px;
+  font-size: 20px;
+  font-weight: 600;
 }
-
 label,
 .rotulo {
-    display: block;
-    margin-bottom: 6px;
-    font-size: 16px;
-    font-weight: 500;
+  display: block;
+  margin-bottom: 6px;
+  font-size: 16px;
+  font-weight: 500;
 }
-
 input,
 select,
 textarea {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 18px;
-    color: #20272C;
-    background-color: #FFFFFF;
-    border: 1px solid #B8B2A7;
-    border-radius: 2px;
-    font: inherit;
-    font-size: 16px;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  color: #20272C;
+  background-color: #FFFFFF;
+  border: 1px solid #B8B2A7;
+  border-radius: 2px;
+  font: inherit;
+  font-size: 16px;
 }
-
 textarea {
-    resize: vertical;
-    margin-bottom: 0;
+  resize: vertical;
+  margin-bottom: 0;
 }
-
 .opcoes {
-    display: flex;
-    gap: 24px;
-    margin-bottom: 16px;
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
 }
-
 .opcoes input {
-    width: auto;
-    margin: 0 5px 0 0;
+  width: auto;
+  margin: 0 5px 0 0;
 }
-
 .botoes {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-    margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 24px;
 }
-
 .botao-claro {
-    background-color: transparent;
-    border-color: #79766F;
+  background-color: transparent;
+  border-color: #79766F;
 }
-
 .botao-claro:hover {
-    background-color: #DFDBD2;
-    border-color: #79766F;
+  background-color: #DFDBD2;
+  border-color: #79766F;
 }
 
 /* Rodapé e créditos das fotografias usadas. */
 footer {
-    background-color: #20272C;
-    color: #FAF9F6;
-    padding: 32px 0;
-    font-size: 16px;
+  background-color: #20272C;
+  color: #FAF9F6;
+  padding: 32px 0;
+  font-size: 16px;
 }
-
 .rodape {
-    display: flex;
-    justify-content: space-between;
-    gap: 24px;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
 }
-
 .links-rodape {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
 }
-
 footer a {
-    color: #F0C760;
+  color: #F0C760;
 }
-
 .creditos {
-    margin-top: 24px;
-    padding-top: 16px;
-    border-top: 1px solid #505659;
-    font-size: 14px;
-    color: #CECFCB;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #505659;
+  font-size: 14px;
+  color: #CECFCB;
 }
 
 /* No celular, os grupos passam para uma coluna. */
+
 @media (max-width: 768px) {
-    .cabecalho,
-    .abertura,
-    .sobre-conteudo,
-    .grupos-formulario,
-    .contato > .container,
-    .rodape {
-        flex-direction: column;
-    }
-
-    .cabecalho {
-        padding: 18px 0;
-        gap: 16px;
-    }
-
-    .menu {
-        gap: 12px 22px;
-        justify-content: center;
-    }
-
-    .abertura {
-        align-items: stretch;
-        gap: 30px;
-        padding: 38px 0;
-    }
-
-    h1 {
-        font-size: 42px;
-    }
-
-    h2 {
-        font-size: 28px;
-    }
-
-    .foto-abertura img {
-        height: 250px;
-        border-radius: 100px 100px 4px 4px;
-    }
-
-    .secao {
-        padding: 40px 0;
-    }
-
-    .card {
-        align-items: stretch;
-        flex-direction: column;
-    }
-
-    .card img {
-        width: 100%;
-        height: 220px;
-    }
-
-    .sobre-conteudo {
-        gap: 28px;
-    }
-
-    .contato > .container {
-        gap: 20px;
-    }
-
-    .contato .titulo-secao {
-        margin-top: 0;
-    }
-
-    .atendimento {
-        padding-left: 0;
-        border-left: 0;
-    }
-
-    .grupos-formulario {
-        gap: 22px;
-    }
-
-    fieldset {
-        padding: 18px;
-    }
-
-    th, td {
-        padding: 12px 8px;
-    }
-
-    .rodape {
-        align-items: flex-start;
-    }
+  .cabecalho,
+  .abertura,
+  .sobre-conteudo,
+  .grupos-formulario,
+  .contato > .container,
+  .rodape {
+    flex-direction: column;
+  }
+  .cabecalho {
+    padding: 18px 0;
+    gap: 16px;
+  }
+  .menu {
+    gap: 12px 22px;
+    justify-content: center;
+  }
+  .abertura {
+    align-items: stretch;
+    gap: 30px;
+    padding: 38px 0;
+  }
+  h1 {
+    font-size: 42px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+  .foto-abertura img {
+    height: 250px;
+    border-radius: 100px 100px 4px 4px;
+  }
+  .secao {
+    padding: 40px 0;
+  }
+  .card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .card img {
+    width: 100%;
+    height: 220px;
+  }
+  .sobre-conteudo {
+    gap: 28px;
+  }
+  .contato > .container {
+    gap: 20px;
+  }
+  .contato .titulo-secao {
+    margin-top: 0;
+  }
+  .atendimento {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .grupos-formulario {
+    gap: 22px;
+  }
+  fieldset {
+    padding: 18px;
+  }
+  th, td {
+    padding: 12px 8px;
+  }
+  .rodape {
+    align-items: flex-start;
+  }
 }
